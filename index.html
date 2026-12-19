@@ -4,6 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070707">
   <title>Team Ribeiro | Treinador Samuel Ribeiro - Alta Performance</title>
   <meta name="description"
     content="Consultoria fitness de elite e personal training com o Treinador Samuel Ribeiro. Hipertrofia científica de precisão, ganho de massa magra, densidade muscular e resultados reais.">
@@ -11,46 +12,99 @@
     content="Samuel Ribeiro, Team Ribeiro, personal trainer, consultoria online, hipertrofia, ganho de massa magra, alta performance, musculação, consultoria fitness">
 
   <!-- Favicon Oficial -->
-  <link rel="icon" type="image/png" href="Assets/logo.png">
-  <link rel="apple-touch-icon" href="Assets/logo.png">
+  <link rel="icon" type="image/png" href="assets/logo/favicon.png">
+  <link rel="apple-touch-icon" href="assets/logo/favicon.png">
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://ribeiroteam.vercel.app/">
 
   <!-- Open Graph / Meta Social -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Team Ribeiro | Treinador Samuel Ribeiro">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Team Ribeiro">
+  <meta property="og:url" content="https://ribeiroteam.vercel.app/">
+  <meta property="og:title" content="Team Ribeiro | Treinador Samuel Ribeiro - Alta Performance">
   <meta property="og:description"
     content="Força, técnica e resultado real. Consultoria e acompanhamento de alta performance com foco em hipertrofia e estética muscular.">
-  <meta property="og:image" content="Assets/eu/fotocapa.jpeg">
+  <meta property="og:image" content="https://ribeiroteam.vercel.app/assets/images/coach/og-team-ribeiro.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Team Ribeiro — Treinador Samuel Ribeiro">
 
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            carbon: {
-              950: '#070707',
-              900: '#0c0c0e',
-              850: '#111114',
-              800: '#18181c',
-              700: '#222228'
-            },
-            scarlet: {
-              DEFAULT: '#E50914',
-              glow: '#ff1a26',
-              dark: '#990000',
-              muted: 'rgba(229, 9, 20, 0.15)'
-            }
-          },
-          fontFamily: {
-            display: ['Syne', 'Bebas Neue', 'sans-serif'],
-            bebas: ['Bebas Neue', 'sans-serif'],
-            body: ['Plus Jakarta Sans', 'sans-serif']
+  <!-- Twitter / Summary Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Team Ribeiro | Treinador Samuel Ribeiro - Alta Performance">
+  <meta name="twitter:description"
+    content="Força, técnica e resultado real. Consultoria online de hipertrofia e alta performance com o Treinador Samuel Ribeiro.">
+  <meta name="twitter:image" content="https://ribeiroteam.vercel.app/assets/images/coach/og-team-ribeiro.jpg">
+
+  <!-- Dados Estruturados (JSON-LD Schema) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://ribeiroteam.vercel.app/#samuel-ribeiro",
+          "name": "Samuel Ribeiro",
+          "alternateName": "Treinador Samuel Ribeiro",
+          "jobTitle": "Personal Trainer & Coach de Alta Performance",
+          "url": "https://ribeiroteam.vercel.app/",
+          "image": "https://ribeiroteam.vercel.app/assets/images/coach/samuel-ribeiro.webp",
+          "sameAs": [
+            "https://www.instagram.com/treinador_samuelribeiro/"
+          ],
+          "telephone": "+55-35-9865-7628",
+          "worksFor": {
+            "@id": "https://ribeiroteam.vercel.app/#organization"
           }
+        },
+        {
+          "@type": "SportsActivityLocation",
+          "@id": "https://ribeiroteam.vercel.app/#organization",
+          "name": "Team Ribeiro",
+          "description": "Consultoria fitness de elite e treinamento personalizado de hipertrofia e alta performance com o Treinador Samuel Ribeiro.",
+          "url": "https://ribeiroteam.vercel.app/",
+          "logo": "https://ribeiroteam.vercel.app/assets/logo/logo-team-ribeiro.webp",
+          "image": "https://ribeiroteam.vercel.app/assets/images/coach/og-team-ribeiro.jpg",
+          "telephone": "+55-35-9865-7628",
+          "sameAs": [
+            "https://www.instagram.com/treinador_samuelribeiro/"
+          ],
+          "areaServed": "BR",
+          "founder": {
+            "@id": "https://ribeiroteam.vercel.app/#samuel-ribeiro"
+          },
+          "makesOffer": [
+            {
+              "@type": "Offer",
+              "name": "Plano Bronze (Trimestral)",
+              "price": "540.00",
+              "priceCurrency": "BRL",
+              "url": "https://go.primecoaching.com.br/c/ZXqUKt1837"
+            },
+            {
+              "@type": "Offer",
+              "name": "Plano Silver (Semestral)",
+              "price": "900.00",
+              "priceCurrency": "BRL",
+              "url": "https://go.primecoaching.com.br/c/EgfnLFhFz7"
+            },
+            {
+              "@type": "Offer",
+              "name": "Plano Gold VIP (Anual)",
+              "price": "1600.00",
+              "priceCurrency": "BRL",
+              "url": "https://go.primecoaching.com.br/c/yvUKDBiJAG"
+            }
+          ]
         }
-      }
+      ]
     }
   </script>
+
+  <!-- Boot Flag (Zero Script Inline) -->
+  <script src="js/boot-flag.js?v=20261218"></script>
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -59,15 +113,14 @@
     href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,700&family=Syne:wght@700;800;900&display=swap"
     rel="stylesheet">
 
-  <!-- Lucide Icons CDN -->
-  <script src="https://unpkg.com/lucide@latest"></script>
-
-  <!-- Custom Stylesheet -->
-  <link rel="stylesheet" href="css/style.css">
+  <!-- Compiled Static Tailwind & Custom Stylesheets -->
+  <link rel="stylesheet" href="css/tailwind.min.css?v=20261218">
+  <link rel="stylesheet" href="css/style.css?v=20261218">
+  <link rel="stylesheet" href="css/sections/vl-tech-credit-bar.css?v=20261218">
 </head>
 
 <body
-  class="bg-[#070707] text-[#FFFFFF] font-body selection:bg-red-600 selection:text-white overflow-x-hidden w-full max-w-full pb-16 lg:pb-0">
+  class="bg-[#070707] text-[#FFFFFF] font-body selection:bg-red-600 selection:text-white overflow-x-clip w-full max-w-full pb-24 lg:pb-0">
 
   <!-- ========================================================================
        PRELOADER COM ANIMAÇÃO DE CONTAGEM & LOGOTIPO OFICIAL
@@ -75,17 +128,17 @@
   <div id="preloader"
     class="fixed inset-0 z-[100] bg-[#070707] flex flex-col items-center justify-center select-none overflow-hidden">
 
-    <!-- Luz de Fundo Vermelha (Glow Volumétrico) -->
-    <div class="absolute w-72 h-72 bg-red-600/15 rounded-full blur-[110px] pointer-events-none -z-10 animate-pulse">
+    <!-- Luz de Fundo Vermelha (Radial Gradient Puro - Zero GPU Blur) -->
+    <div class="ambient-glow ambient-glow--preloader pointer-events-none -z-10" aria-hidden="true">
     </div>
 
     <div class="relative z-10 flex flex-col items-center">
 
       <!-- Logo Oficial 'TR' -->
       <div class="relative mb-5 flex items-center justify-center">
-        <img src="Assets/logo.png" alt="Team Ribeiro Logo" id="preloader-logo"
-          class="h-16 sm:h-20 w-auto object-contain mx-auto"
-          style="filter: drop-shadow(0 0 16px rgba(255, 255, 255, 0.2)) drop-shadow(0 0 35px rgba(229, 9, 20, 0.35));">
+        <img src="assets/logo/logo-team-ribeiro.webp" alt="Team Ribeiro Logo" id="preloader-logo"
+          width="655" height="422" loading="eager" decoding="async"
+          class="h-16 sm:h-20 w-auto object-contain mx-auto">
       </div>
 
       <!-- Barra de Progresso Minimalista -->
@@ -109,32 +162,33 @@
        ======================================================================== -->
   <header id="main-header"
     class="fixed top-0 left-0 w-full z-50 transition-all duration-300 py-3.5 sm:py-5 px-4 sm:px-6 lg:px-8">
-    <div class="max-w-7xl mx-auto flex items-center justify-between">
+    <div class="max-w-7xl mx-auto flex items-center justify-between gap-4">
 
       <!-- Logo Branding Oficial -->
-      <a href="#inicio" class="flex items-center gap-3 group focus:outline-none" aria-label="Team Ribeiro Início">
-        <img src="Assets/logo.png" alt="Team Ribeiro Logo"
-          class="h-9 sm:h-11 w-auto object-contain filter drop-shadow-[0_0_12px_rgba(255,255,255,0.25)] group-hover:scale-105 transition-transform duration-300">
-        <div class="flex flex-col">
+      <a href="#inicio" class="flex items-center gap-2.5 xl:gap-3 shrink-0 group focus:outline-none" aria-label="Team Ribeiro Início">
+        <img src="assets/logo/logo-team-ribeiro.webp" alt="Team Ribeiro Logo" width="655" height="422"
+          loading="eager" decoding="async"
+          class="h-9 sm:h-10 xl:h-11 w-auto object-contain shrink-0 filter drop-shadow-[0_0_12px_rgba(255,255,255,0.25)] group-hover:scale-105 transition-transform duration-300">
+        <div class="flex flex-col whitespace-nowrap">
           <span
-            class="font-display font-black text-lg tracking-wider text-white leading-tight flex items-center gap-1.5">
+            class="font-display font-black text-base xl:text-lg tracking-wider text-white leading-tight flex items-center gap-1.5">
             TEAM <span class="text-red-600">RIBEIRO</span>
           </span>
-          <span class="text-[10px] tracking-[0.2em] uppercase font-semibold text-gray-400">
+          <span class="text-[9px] xl:text-[10px] tracking-[0.18em] uppercase font-semibold text-gray-400">
             Treinador Samuel Ribeiro
           </span>
         </div>
       </a>
 
       <!-- Desktop Navigation Links -->
-      <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-gray-300">
+      <nav aria-label="Navegação principal" class="hidden lg:flex items-center gap-3.5 xl:gap-5 text-xs xl:text-[13px] font-medium text-gray-300 whitespace-nowrap">
         <a href="#inicio" class="hover:text-red-500 transition-colors duration-200">Início</a>
-        <a href="#metodologia-app" class="hover:text-red-500 transition-colors duration-200">App & Planilha</a>
+        <a href="#metodologia-app" class="hover:text-red-500 transition-colors duration-200">App</a>
         <a href="#metodo" class="hover:text-red-500 transition-colors duration-200">Método</a>
         <a href="#deadlift-section"
           class="hover:text-red-500 transition-colors duration-200 flex items-center gap-1.5 text-white font-semibold">
-          <span class="w-2 h-2 rounded-full bg-red-600 animate-ping"></span>
-          Hipertrofia 3D
+          <span class="w-2 h-2 rounded-full bg-red-600 animate-ping shrink-0"></span>
+          <span>Hipertrofia 3D</span>
         </a>
         <a href="#planos" class="hover:text-red-500 transition-colors duration-200">Planos</a>
         <a href="#resultados" class="hover:text-red-500 transition-colors duration-200">Resultados</a>
@@ -144,13 +198,13 @@
       </nav>
 
       <!-- Action Button CTA & Social Quick Links -->
-      <div class="hidden lg:flex items-center gap-2.5">
+      <div class="hidden lg:flex items-center gap-2 shrink-0 whitespace-nowrap">
         <!-- Ícone Instagram Oficial (SVG Vetorial Limpo) -->
         <a href="https://www.instagram.com/treinador_samuelribeiro" target="_blank" rel="noopener noreferrer"
           aria-label="Instagram do Treinador Samuel Ribeiro"
           class="group inline-flex items-center justify-center w-9 h-9 rounded-xl bg-white/5 border border-white/10 hover:border-red-600/50 hover:bg-red-600/10 text-neutral-400 hover:text-red-500 transition-all duration-300 shadow-sm hover:shadow-[0_0_15px_rgba(229,9,20,0.35)]">
           <svg class="w-4 h-4 transition-transform duration-300 group-hover:scale-110" viewBox="0 0 24 24" fill="none"
-            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
             <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
             <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
@@ -162,7 +216,7 @@
           target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp com Team Ribeiro"
           class="group inline-flex items-center justify-center w-9 h-9 rounded-xl bg-white/5 border border-white/10 hover:border-red-600/50 hover:bg-red-600/10 text-neutral-400 hover:text-red-500 transition-all duration-300 shadow-sm hover:shadow-[0_0_15px_rgba(229,9,20,0.35)]">
           <svg class="w-4 h-4 transition-transform duration-300 group-hover:scale-110" viewBox="0 0 24 24" fill="none"
-            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path
               d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z">
             </path>
@@ -172,14 +226,14 @@
         <!-- Botão CTA Principal -->
         <a href="https://wa.me/553598657628?text=Ol%C3%A1%20Samuel!%20Quero%20fazer%20parte%20do%20Team%20Ribeiro%20e%20transformar%20meu%20f%C3%ADsico."
           target="_blank" rel="noopener noreferrer"
-          class="btn-primary px-5 py-2.5 rounded-xl text-xs font-bold uppercase tracking-wider flex items-center gap-2 shadow-[0_0_20px_rgba(229,9,20,0.4)]">
-          <i data-lucide="message-circle" class="w-4 h-4"></i>
+          class="btn-primary px-4 xl:px-5 py-2.5 rounded-xl text-[11px] xl:text-xs font-bold uppercase tracking-wider flex items-center gap-2 whitespace-nowrap shadow-[0_0_20px_rgba(229,9,20,0.4)]">
+          <i data-lucide="message-circle" class="w-4 h-4 shrink-0"></i>
           <span>Entrar para o Time</span>
         </a>
       </div>
 
       <!-- Mobile Hamburger Button -->
-      <button id="mobile-menu-toggle" aria-label="Abrir Menu"
+      <button id="mobile-menu-toggle" aria-label="Abrir Menu" aria-expanded="false" aria-controls="mobile-drawer"
         class="lg:hidden text-white p-2.5 rounded-xl bg-neutral-900/80 border border-white/10 hover:border-white/20 transition-all focus:outline-none cursor-pointer flex items-center justify-center">
         <i data-lucide="menu" class="w-6 h-6"></i>
       </button>
@@ -193,7 +247,7 @@
           class="mobile-nav-link py-3 px-2 border-b border-white/5 hover:text-red-500 transition-colors">Início</a>
         <a href="#metodologia-app"
           class="mobile-nav-link py-3 px-2 border-b border-white/5 hover:text-red-500 flex items-center justify-between">
-          <span>Planilha DE Treino Personalizada</span>
+          <span>Planilha de Treino Personalizada</span>
           <span
             class="text-[10px] text-red-400 font-bold px-2 py-0.5 rounded bg-red-950/80 border border-red-700/50">Personalizado</span>
         </a>
@@ -243,24 +297,22 @@
     <!-- Video Hero Background Layer -->
     <div class="absolute inset-0 w-full h-full z-0 overflow-hidden pointer-events-none">
       <!-- Dark Fallback Background Image -->
-      <img id="hero-video-fallback" src="Assets/eu/fotocapa.jpeg" alt="Treinador Samuel Ribeiro"
+      <img id="hero-video-fallback" src="assets/images/coach/samuel-ribeiro.webp" alt="Treinador Samuel Ribeiro"
+        width="900" height="1124" loading="eager" fetchpriority="high" decoding="async"
         class="absolute inset-0 w-full h-full object-cover object-top opacity-30 filter blur-[2px] transition-opacity duration-700">
 
       <!-- Video Element -->
-      <video id="hero-video" autoplay muted loop playsinline webkit-playsinline x5-playsinline preload="auto"
-        poster="Assets/eu/fotocapa.jpeg" src="Assets/hero-video.mp4"
+      <video id="hero-video" autoplay muted loop playsinline webkit-playsinline x5-playsinline preload="metadata"
+        poster="assets/images/coach/samuel-ribeiro.webp" src="assets/videos/hero-loop.mp4"
         class="absolute inset-0 w-full h-full object-cover object-center scale-105">
-        <source src="Assets/hero-video.mp4" type="video/mp4">
-        <source src="Assets/video%20hero/WhatsApp%20Video%202026-10-26%20at%2018.57.44.mp4" type="video/mp4">
+        <source src="assets/videos/hero-loop.mp4" type="video/mp4">
       </video>
 
       <!-- Calibrated Dark Carbon Gradient Overlays (#070707 & Vignette) -->
       <div class="absolute inset-0 bg-gradient-to-t from-[#070707] via-[#070707]/80 to-[#070707]/75"></div>
       <div class="absolute inset-0 bg-gradient-to-r from-[#070707] via-[#070707]/75 to-transparent"></div>
-      <!-- Subtle Red Volumetric Ambient Radial Glow -->
-      <div
-        class="absolute top-1/4 -right-20 w-[550px] h-[550px] bg-red-600/15 rounded-full filter blur-[130px] pointer-events-none">
-      </div>
+      <!-- Subtle Red Volumetric Ambient Radial Glow (Zero GPU Blur) -->
+      <div class="ambient-glow ambient-glow--hero pointer-events-none" aria-hidden="true"></div>
     </div>
 
     <!-- Main Content Container -->
@@ -318,7 +370,7 @@
           <div class="flex flex-col">
             <span class="font-display font-extrabold text-xl sm:text-3xl text-white" data-counter-target="500"
               data-counter-prefix="+">
-              +50
+              +500
             </span>
             <span class="text-[10px] sm:text-[11px] text-gray-400 uppercase tracking-wider font-medium">Vidas
               Transformadas</span>
@@ -334,24 +386,18 @@
           </div>
 
           <div class="flex flex-col">
-            <span class="font-display font-extrabold text-xl sm:text-3xl text-white">
-
+            <span class="font-display font-extrabold text-xl sm:text-3xl text-white" data-counter-target="5"
+              data-counter-prefix="+">
+              +5
             </span>
-            <span class="text-[10px] sm:text-[11px] text-gray-400 uppercase tracking-wider font-medium"></span>
+            <span class="text-[10px] sm:text-[11px] text-gray-400 uppercase tracking-wider font-medium">Anos de
+              Experiência</span>
           </div>
         </div>
       </div>
 
-      <!-- Right Column: Samuel Ribeiro Featured Trainer Portrait (Order-2 on mobile, Order-2 on desktop) -->
-      <div id="hero-coach-frame"
-        class="lg:col-span-5 flex flex-col items-center justify-center order-2 lg:order-2 w-full mt-2 lg:mt-0">
-        <div class="relative w-full max-w-[280px] sm:max-w-xs md:max-w-sm mx-auto group">
-          <!-- Subtle Red Volumetric Halo behind the Trainer Portrait -->
-          <div
-            class="absolute -inset-2 bg-gradient-to-t from-red-600/25 via-red-950/15 to-transparent rounded-3xl blur-2xl -z-10 pointer-events-none">
-          </div>
-        </div>
-      </div>
+      <!-- Right Column: Respiro visual para o vídeo hero de fundo -->
+      <div id="hero-coach-frame" class="hidden lg:block lg:col-span-5 lg:order-2" aria-hidden="true"></div>
     </div>
   </section>
 
@@ -362,10 +408,8 @@
   <section id="metodologia-app"
     class="py-20 sm:py-28 px-4 sm:px-8 relative bg-gradient-to-b from-[#070707] via-[#0c0c11] to-[#070707] border-b border-white/5 overflow-hidden">
 
-    <!-- Ambient Red Background Glow -->
-    <div
-      class="absolute top-1/2 left-1/4 -translate-y-1/2 w-[600px] h-[600px] bg-red-600/10 rounded-full blur-[150px] pointer-events-none">
-    </div>
+    <!-- Ambient Red Background Glow (Zero GPU Blur) -->
+    <div class="ambient-glow ambient-glow--app pointer-events-none" aria-hidden="true"></div>
 
     <div class="max-w-7xl mx-auto relative z-10">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
@@ -427,8 +471,8 @@
                       TR
                     </div>
                     <div>
-                      <h5 class="text-xs font-bold text-white uppercase font-display leading-tight">Team Ribeiro Pro
-                      </h5>
+                      <p class="text-xs font-bold text-white uppercase font-display leading-tight">Team Ribeiro Pro
+                      </p>
                       <span class="text-[10px] text-gray-400">Semana 4 • Mesociclo de Força</span>
                     </div>
                   </div>
@@ -454,7 +498,7 @@
                     <div>
                       <span class="text-[9px] font-bold text-red-400 uppercase tracking-widest block">Exercício
                         Principal</span>
-                      <h6 class="text-xs font-bold text-white">Levantamento Terra (Deadlift)</h6>
+                      <p class="text-xs font-bold text-white">Levantamento Terra (Deadlift)</p>
                     </div>
                     <span
                       class="text-[9px] font-semibold text-emerald-400 bg-emerald-950/60 px-2 py-0.5 rounded border border-emerald-800/40">
@@ -555,9 +599,9 @@
                 <i data-lucide="sliders" class="w-5 h-5"></i>
               </div>
               <div>
-                <h4 class="text-base font-bold text-white uppercase font-display mb-1">
+                <h3 class="text-base font-bold text-white uppercase font-display mb-1">
                   1. Planilhas 100% Individualizadas
-                </h4>
+                </h3>
                 <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
                   Volume, intensidade e seleção de exercícios calculados com precisão para a sua rotina, alavancas
                   ósseas e objetivos específicos.
@@ -572,9 +616,9 @@
                 <i data-lucide="video" class="w-5 h-5"></i>
               </div>
               <div>
-                <h4 class="text-base font-bold text-white uppercase font-display mb-1">
+                <h3 class="text-base font-bold text-white uppercase font-display mb-1">
                   2. Feedback Técnico por Vídeo
-                </h4>
+                </h3>
                 <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
                   Envie a gravação dos seus exercícios e receba correções angulares detalhadas do Treinador Samuel
                   Ribeiro a cada fase do movimento.
@@ -589,9 +633,9 @@
                 <i data-lucide="trending-up" class="w-5 h-5"></i>
               </div>
               <div>
-                <h4 class="text-base font-bold text-white uppercase font-display mb-1">
+                <h3 class="text-base font-bold text-white uppercase font-display mb-1">
                   3. Progressão Contínua de Cargas
-                </h4>
+                </h3>
                 <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
                   Registro sistemático de RPE e quilagem semana após semana, quebrando qualquer platô de força ou
                   hipertrofia.
@@ -602,7 +646,7 @@
           </div>
 
           <!-- Botão de Ação -->
-          <a href="https://wa.me/553598657628?text=Ol%C3%A1%20Samuel!%20Quero%20acessar%20a%20minha%20consultoria%20com%20a%20planilha%20individualizada%20da%20Ribeiro%20Team."
+          <a href="https://wa.me/553598657628?text=Ol%C3%A1%20Samuel!%20Quero%20acessar%20a%20minha%20consultoria%20com%20a%20planilha%20individualizada%20do%20Team%20Ribeiro."
             target="_blank" rel="noopener noreferrer"
             class="btn-primary px-8 py-4 rounded-xl text-xs font-bold uppercase tracking-wider flex items-center gap-3 shadow-[0_0_25px_rgba(229,9,20,0.5)]">
             <span>Acessar Minha Consultoria</span>
@@ -629,7 +673,7 @@
           A CIÊNCIA POR TRÁS DO <span class="text-red-600">SEU RESULTADO</span>
         </h2>
         <p class="text-neutral-300 text-sm sm:text-base max-w-2xl leading-relaxed">
-          Chega de treinos genéricos da internet, aqui no team ribeiro cada estratégia é construída a partir das suas
+          Chega de treinos genéricos da internet, aqui no Team Ribeiro cada estratégia é construída a partir das suas
           características individuais, dos seus objetivos e da ciência do treinamento.
         </p>
       </div>
@@ -641,7 +685,8 @@
         <div class="lg:col-span-5 w-full">
           <div
             class="relative rounded-3xl overflow-hidden border border-white/10 bg-[#121214]/80 backdrop-blur-md shadow-2xl group">
-            <img src="Assets/eu/fotocapa.jpeg" alt="Samuel Ribeiro - Fundador & Treinador"
+            <img src="assets/images/coach/samuel-ribeiro.webp" alt="Samuel Ribeiro - Fundador & Treinador"
+              width="900" height="1124" loading="lazy" decoding="async"
               class="aspect-[4/5] w-full object-cover object-top filter contrast-[1.05] brightness-[1.02] transition-transform duration-500 group-hover:scale-105">
 
             <!-- Overlay inferior em degradê com contraste reforçado -->
@@ -653,7 +698,7 @@
                 SAMUEL RIBEIRO
               </h3>
               <p class="text-neutral-300 text-xs sm:text-sm mt-1 leading-relaxed">
-                A mais de 5 anos mudando vidas, especialista em hipertrofia avançada, quebra de platô, reabilitação e
+                Há mais de 5 anos mudando vidas, especialista em hipertrofia avançada, quebra de platô, reabilitação e
                 estética corporal de alto impacto.
               </p>
             </div>
@@ -675,7 +720,7 @@
                 Treino 100% Personalizado
               </h4>
               <p class="text-neutral-300 text-sm leading-relaxed">
-                Cada corpo responde ao estímulo de um jeito; fichas prontas não moldam o seu físico,desenhamos cada
+                Cada corpo responde ao estímulo de um jeito; fichas prontas não moldam o seu físico, desenhamos cada
                 detalhe da periodização para acelerar a queima de gordura e o ganho muscular.
               </p>
             </div>
@@ -729,12 +774,10 @@
        4. MÓDULO 3D INTERATIVO: LEVANTAMENTO TERRA / DEADLIFT (MODELO 3)
        ======================================================================== -->
   <section id="deadlift-section"
-    class="py-24 px-4 sm:px-8 relative bg-gradient-to-b from-[#070707] via-[#0b0b0e] to-[#070707] border-y border-white/5">
+    class="py-24 px-4 sm:px-8 relative bg-gradient-to-b from-[#070707] via-[#0b0b0e] to-[#070707] border-y border-white/5 overflow-x-clip">
 
-    <!-- Ambient Red Background Glow -->
-    <div
-      class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[700px] bg-red-600/10 rounded-full blur-[160px] pointer-events-none">
-    </div>
+    <!-- Ambient Red Background Glow (Zero GPU Blur) -->
+    <div class="ambient-glow ambient-glow--deadlift pointer-events-none" aria-hidden="true"></div>
 
     <div class="max-w-7xl mx-auto relative z-10">
 
@@ -761,17 +804,17 @@
         <div class="flex flex-wrap items-center justify-between gap-4 mb-4 pb-4 border-b border-white/10">
 
           <!-- Phase Switcher Tabs -->
-          <div class="flex items-center gap-2 bg-neutral-900/90 p-1 rounded-xl border border-white/10 text-xs">
+          <div class="flex flex-wrap items-center gap-1.5 sm:gap-2 bg-neutral-900/90 p-1 rounded-xl border border-white/10 text-xs">
             <button data-phase-btn="0.0"
-              class="active-phase px-3.5 py-1.5 rounded-lg font-bold uppercase transition-all duration-200 text-white bg-red-600 shadow-[0_0_15px_rgba(229,9,20,0.5)]">
+              class="active-phase px-3 sm:px-3.5 py-1.5 rounded-lg font-bold uppercase transition-all duration-200 text-gray-400 hover:text-white cursor-pointer">
               Fase 1: Setup
             </button>
             <button data-phase-btn="0.5"
-              class="px-3.5 py-1.5 rounded-lg font-bold uppercase transition-all duration-200 text-gray-400 hover:text-white">
+              class="px-3 sm:px-3.5 py-1.5 rounded-lg font-bold uppercase transition-all duration-200 text-gray-400 hover:text-white cursor-pointer">
               Fase 2: Tração
             </button>
             <button data-phase-btn="1.0"
-              class="px-3.5 py-1.5 rounded-lg font-bold uppercase transition-all duration-200 text-gray-400 hover:text-white">
+              class="px-3 sm:px-3.5 py-1.5 rounded-lg font-bold uppercase transition-all duration-200 text-gray-400 hover:text-white cursor-pointer">
               Fase 3: Lockout
             </button>
           </div>
@@ -788,14 +831,14 @@
             </div>
 
             <!-- Vector Toggle -->
-            <button id="deadlift-vector-toggle"
+            <button id="deadlift-vector-toggle" aria-pressed="true"
               class="bg-red-600 text-white px-3 py-1.5 rounded-xl text-xs font-semibold flex items-center gap-1.5 border border-red-500/50 shadow-[0_0_12px_rgba(229,9,20,0.3)]">
               <i data-lucide="crosshair" class="w-3.5 h-3.5"></i>
               <span class="hidden sm:inline">Vetores</span>
             </button>
 
             <!-- Auto-Play Demonstration -->
-            <button id="deadlift-play-toggle"
+            <button id="deadlift-play-toggle" aria-pressed="false"
               class="px-3 py-1.5 rounded-xl text-xs font-semibold flex items-center gap-1.5 border border-white/15 bg-neutral-800 text-gray-200 hover:bg-neutral-700 transition-colors">
               <i data-lucide="play" class="w-3.5 h-3.5 text-red-500"></i>
               <span>Execução Contínua</span>
@@ -833,10 +876,10 @@
               </span>
             </div>
 
-            <h4 id="3d-card-title"
+            <h3 id="3d-card-title"
               class="text-sm sm:text-base font-bold text-white uppercase font-display mb-2 sm:mb-3">
               Fase 1: Setup & Saída
-            </h4>
+            </h3>
 
             <!-- Active Muscles Badges -->
             <div class="mb-2 sm:mb-3">
@@ -1009,12 +1052,12 @@
 
           <!-- Top / Content Area -->
           <div>
-            <div class="flex items-center justify-between mb-4">
+            <div class="flex items-center justify-between gap-2 mb-4">
               <span
-                class="px-3 py-1 rounded-full bg-red-950/80 border border-red-600/40 text-red-300 text-[10px] font-black uppercase tracking-widest">
+                class="px-2.5 py-1 rounded-full bg-red-950/80 border border-red-600/40 text-red-300 text-[10px] font-black uppercase tracking-widest whitespace-nowrap">
                 Semestral • 6 Meses
               </span>
-              <span class="text-xs text-red-400 font-bold uppercase tracking-wider">Intermediário Avançado</span>
+              <span class="text-[11px] text-red-400 font-bold uppercase tracking-wider text-right">Intermediário</span>
             </div>
 
             <!-- Title & Concept -->
@@ -1139,12 +1182,12 @@
             <!-- Price Box (Valor Cheio Principal / Parcela Menor) -->
             <div
               class="p-4 rounded-xl bg-gradient-to-r from-amber-950/30 to-red-950/20 border border-amber-500/30 mb-6">
-              <div class="flex items-center justify-between mb-1">
-                <span class="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-amber-400/90">
+              <div class="flex items-center justify-between gap-2 mb-1">
+                <span class="text-[10px] font-bold uppercase tracking-wider text-amber-400/90 whitespace-nowrap">
                   Valor Total à Vista
                 </span>
                 <span
-                  class="text-[10px] font-black uppercase tracking-widest px-2 py-0.5 rounded bg-amber-500/20 text-amber-300 border border-amber-500/40">
+                  class="text-[9px] font-black uppercase tracking-wider px-2 py-0.5 rounded bg-amber-500/20 text-amber-300 border border-amber-500/40 whitespace-nowrap">
                   Melhor Custo-Benefício
                 </span>
               </div>
@@ -1218,7 +1261,7 @@
        6. GALERIA DE AUTORIDADE, BASTIDORES & PROVA SOCIAL
        ======================================================================== -->
   <section id="resultados"
-    class="py-24 px-4 sm:px-8 relative bg-gradient-to-b from-[#070707] via-[#09090c] to-[#070707]">
+    class="py-24 px-4 sm:px-8 relative bg-gradient-to-b from-[#070707] via-[#09090c] to-[#070707] overflow-x-clip">
     <div class="max-w-7xl mx-auto">
 
       <!-- Section Header -->
@@ -1289,8 +1332,9 @@
             <div id="before-after-card" class="comparison-card group">
 
               <!-- Base Layer: ANTES -->
-              <img id="case-before-img" src="Assets/adicionar antes e depois/antes1.jpeg"
-                alt="Aluno Antes da Consultoria"
+              <img id="case-before-img" src="assets/images/transformacoes/caso-01-antes.webp"
+                alt="Caso 1 — Aluno antes do protocolo de hipertrofia Team Ribeiro"
+                width="820" height="1084" loading="lazy" decoding="async"
                 class="absolute inset-0 w-full h-full object-cover object-center pointer-events-none transition-opacity duration-300">
 
               <!-- Badge ANTES (Canto Superior Esquerdo) -->
@@ -1303,8 +1347,9 @@
               <div id="comparison-after-layer"
                 class="absolute inset-0 w-full h-full overflow-hidden pointer-events-none z-10"
                 style="clip-path: polygon(0 0, 50% 0, 50% 100%, 0 100%);">
-                <img id="case-after-img" src="Assets/adicionar antes e depois/depois1.jpeg"
-                  alt="Aluno Depois da Consultoria Team Ribeiro"
+                <img id="case-after-img" src="assets/images/transformacoes/caso-01-depois.webp"
+                  alt="Caso 1 — Aluno depois do protocolo de hipertrofia Team Ribeiro"
+                  width="495" height="772" loading="lazy" decoding="async"
                   class="absolute inset-0 w-full h-full object-cover object-center transition-opacity duration-300">
               </div>
 
@@ -1315,8 +1360,10 @@
               </div>
 
               <!-- Slider Divider Line & Circular Drag Handle -->
-              <div id="comparison-handle" class="comparison-slider-bar" style="left: 50%;">
-                <div class="comparison-slider-btn" aria-label="Arraste para comparar Antes e Depois">
+              <div id="comparison-handle" class="comparison-slider-bar" style="left: 50%;"
+                role="slider" tabindex="0" aria-label="Arraste ou use as setas para comparar Antes e Depois"
+                aria-valuemin="3" aria-valuemax="97" aria-valuenow="50">
+                <div class="comparison-slider-btn" aria-hidden="true">
                   <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
                       d="M8 9l-4 3 4 3m8-6l4 3-4 3">
@@ -1384,7 +1431,8 @@
             target="_blank" rel="noopener noreferrer"
             class="group relative aspect-[3/4] min-h-[380px] sm:min-h-[440px] rounded-3xl overflow-hidden border border-white/10 hover:border-red-600/70 transition-all duration-300 shadow-xl shadow-black/80 hover:shadow-[0_0_25px_rgba(229,9,20,0.35)] flex flex-col justify-end p-6 sm:p-7 block bg-neutral-950 focus:outline-none focus:ring-2 focus:ring-red-500">
             <!-- Imagem de Fundo com Zoom Suave no Hover -->
-            <img src="Assets/galeria/card1_musculacao.jpg" alt="Musculação & Estética - Hipertrofia e Definição"
+            <img src="assets/images/objetivos/musculacao-estetica.webp" alt="Musculação & Estética - Hipertrofia e Definição"
+              width="800" height="1072" loading="lazy" decoding="async"
               class="absolute inset-0 w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-500 will-change-transform">
 
             <!-- Gradiente Escuro Vertical (Garante Contraste Total nos Textos) -->
@@ -1426,7 +1474,8 @@
             target="_blank" rel="noopener noreferrer"
             class="group relative aspect-[3/4] min-h-[380px] sm:min-h-[440px] rounded-3xl overflow-hidden border border-white/10 hover:border-red-600/70 transition-all duration-300 shadow-xl shadow-black/80 hover:shadow-[0_0_25px_rgba(229,9,20,0.35)] flex flex-col justify-end p-6 sm:p-7 block bg-neutral-950 focus:outline-none focus:ring-2 focus:ring-red-500">
             <!-- Imagem de Fundo com Zoom Suave no Hover -->
-            <img src="Assets/galeria/card2_hibrido.jpg" alt="Atleta Híbrido - Corrida e Força"
+            <img src="assets/images/objetivos/treino-hibrido.webp" alt="Atleta Híbrido - Corrida e Força"
+              width="800" height="1072" loading="lazy" decoding="async"
               class="absolute inset-0 w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-500 will-change-transform">
 
             <!-- Gradiente Escuro Vertical (Garante Contraste Total nos Textos) -->
@@ -1468,7 +1517,8 @@
             target="_blank" rel="noopener noreferrer"
             class="group relative aspect-[3/4] min-h-[380px] sm:min-h-[440px] rounded-3xl overflow-hidden border border-white/10 hover:border-red-600/70 transition-all duration-300 shadow-xl shadow-black/80 hover:shadow-[0_0_25px_rgba(229,9,20,0.35)] flex flex-col justify-end p-6 sm:p-7 block bg-neutral-950 focus:outline-none focus:ring-2 focus:ring-red-500">
             <!-- Imagem de Fundo com Zoom Suave no Hover -->
-            <img src="Assets/galeria/card3_hyrox.jpg" alt="HYROX & CrossFit - Alta Performance"
+            <img src="assets/images/objetivos/hyrox-performance.webp" alt="HYROX & CrossFit - Alta Performance"
+              width="800" height="1072" loading="lazy" decoding="async"
               class="absolute inset-0 w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-500 will-change-transform">
 
             <!-- Gradiente Escuro Vertical (Garante Contraste Total nos Textos) -->
@@ -1510,7 +1560,8 @@
             target="_blank" rel="noopener noreferrer"
             class="group relative aspect-[3/4] min-h-[380px] sm:min-h-[440px] rounded-3xl overflow-hidden border border-white/10 hover:border-red-600/70 transition-all duration-300 shadow-xl shadow-black/80 hover:shadow-[0_0_25px_rgba(229,9,20,0.35)] flex flex-col justify-end p-6 sm:p-7 block bg-neutral-950 focus:outline-none focus:ring-2 focus:ring-red-500">
             <!-- Imagem de Fundo com Zoom Suave no Hover -->
-            <img src="Assets/galeria/card4_reabilitacao.jpg" alt="Reabilitação & Bem-Estar - Saúde e Longevidade Ativa"
+            <img src="assets/images/objetivos/reabilitacao-bem-estar.webp" alt="Reabilitação & Bem-Estar - Saúde e Longevidade Ativa"
+              width="800" height="1072" loading="lazy" decoding="async"
               class="absolute inset-0 w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-500 will-change-transform">
 
             <!-- Gradiente Escuro Vertical (Garante Contraste Total nos Textos) -->
@@ -1559,7 +1610,7 @@
             <i data-lucide="instagram" class="w-7 h-7"></i>
           </div>
           <div>
-            <h4 class="text-xl font-bold uppercase text-white font-display">Acompanhe no Instagram</h4>
+            <h3 class="text-xl font-bold uppercase text-white font-display">Acompanhe no Instagram</h3>
             <p class="text-sm text-gray-400">Dicas diárias de hipertrofia, vídeos de execução e bastidores da equipe.
             </p>
           </div>
@@ -1600,9 +1651,9 @@
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
 
         <!-- Card 1 -->
-        <div
+        <div role="button" tabindex="0" aria-label="Ampliar feedback 1 de aluno"
           class="feedback-card bg-[#121214]/80 border border-white/10 rounded-2xl overflow-hidden hover:border-red-600/50 transition-all duration-300 p-3 shadow-lg flex flex-col justify-between group cursor-pointer hover:shadow-[0_10px_30px_rgba(229,9,20,0.2)]"
-          data-feedback-src="Assets/feedback/WhatsApp Image 2026-10-29 at 12.18.52 (1).jpeg" data-feedback-index="0"
+          data-feedback-src="assets/images/feedbacks/feedback-01.webp" data-feedback-index="0"
           data-feedback-caption="Evolução muscular e satisfação com o protocolo personalizado">
           <div>
             <div class="flex items-center justify-between mb-3 px-1 pt-1">
@@ -1625,8 +1676,8 @@
             </div>
             <div
               class="relative w-full rounded-xl overflow-hidden bg-neutral-950 border border-white/5 flex items-center justify-center min-h-[220px]">
-              <img src="Assets/feedback/WhatsApp Image 2026-10-29 at 12.18.52 (1).jpeg"
-                alt="Feedback Aluno Team Ribeiro 1" loading="lazy"
+              <img src="assets/images/feedbacks/feedback-01.webp"
+                alt="Feedback Aluno Team Ribeiro 1" width="964" height="1000" loading="lazy" decoding="async"
                 class="w-full h-auto max-h-[360px] object-contain group-hover:scale-[1.03] transition-transform duration-300">
               <div
                 class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-center gap-2 text-xs font-bold text-white backdrop-blur-[2px]">
@@ -1649,9 +1700,9 @@
         </div>
 
         <!-- Card 2 -->
-        <div
+        <div role="button" tabindex="0" aria-label="Ampliar feedback 2 de aluno"
           class="feedback-card bg-[#121214]/80 border border-white/10 rounded-2xl overflow-hidden hover:border-red-600/50 transition-all duration-300 p-3 shadow-lg flex flex-col justify-between group cursor-pointer hover:shadow-[0_10px_30px_rgba(229,9,20,0.2)]"
-          data-feedback-src="Assets/feedback/WhatsApp Image 2026-10-29 at 12.18.52.jpeg" data-feedback-index="1"
+          data-feedback-src="assets/images/feedbacks/feedback-02.webp" data-feedback-index="1"
           data-feedback-caption="Progresso de carga e ganho de massa magra comprovado">
           <div>
             <div class="flex items-center justify-between mb-3 px-1 pt-1">
@@ -1674,8 +1725,8 @@
             </div>
             <div
               class="relative w-full rounded-xl overflow-hidden bg-neutral-950 border border-white/5 flex items-center justify-center min-h-[220px]">
-              <img src="Assets/feedback/WhatsApp Image 2026-10-29 at 12.18.52.jpeg" alt="Feedback Aluno Team Ribeiro 2"
-                loading="lazy"
+              <img src="assets/images/feedbacks/feedback-02.webp" alt="Feedback Aluno Team Ribeiro 2"
+                width="881" height="1050" loading="lazy" decoding="async"
                 class="w-full h-auto max-h-[360px] object-contain group-hover:scale-[1.03] transition-transform duration-300">
               <div
                 class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-center gap-2 text-xs font-bold text-white backdrop-blur-[2px]">
@@ -1698,9 +1749,9 @@
         </div>
 
         <!-- Card 3 -->
-        <div
+        <div role="button" tabindex="0" aria-label="Ampliar feedback 3 de aluno"
           class="feedback-card bg-[#121214]/80 border border-white/10 rounded-2xl overflow-hidden hover:border-red-600/50 transition-all duration-300 p-3 shadow-lg flex flex-col justify-between group cursor-pointer hover:shadow-[0_10px_30px_rgba(229,9,20,0.2)]"
-          data-feedback-src="Assets/feedback/WhatsApp Image 2026-10-29 at 12.18.53 (1).jpeg" data-feedback-index="2"
+          data-feedback-src="assets/images/feedbacks/feedback-03.webp" data-feedback-index="2"
           data-feedback-caption="Superação de limites e rotina ajustada individualmente">
           <div>
             <div class="flex items-center justify-between mb-3 px-1 pt-1">
@@ -1723,8 +1774,8 @@
             </div>
             <div
               class="relative w-full rounded-xl overflow-hidden bg-neutral-950 border border-white/5 flex items-center justify-center min-h-[220px]">
-              <img src="Assets/feedback/WhatsApp Image 2026-10-29 at 12.18.53 (1).jpeg"
-                alt="Feedback Aluno Team Ribeiro 3" loading="lazy"
+              <img src="assets/images/feedbacks/feedback-03.webp"
+                alt="Feedback Aluno Team Ribeiro 3" width="1000" height="496" loading="lazy" decoding="async"
                 class="w-full h-auto max-h-[360px] object-contain group-hover:scale-[1.03] transition-transform duration-300">
               <div
                 class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-center gap-2 text-xs font-bold text-white backdrop-blur-[2px]">
@@ -1747,9 +1798,9 @@
         </div>
 
         <!-- Card 4 -->
-        <div
+        <div role="button" tabindex="0" aria-label="Ampliar feedback 4 de aluno"
           class="feedback-card bg-[#121214]/80 border border-white/10 rounded-2xl overflow-hidden hover:border-red-600/50 transition-all duration-300 p-3 shadow-lg flex flex-col justify-between group cursor-pointer hover:shadow-[0_10px_30px_rgba(229,9,20,0.2)]"
-          data-feedback-src="Assets/feedback/WhatsApp Image 2026-10-29 at 12.18.53 (2).jpeg" data-feedback-index="3"
+          data-feedback-src="assets/images/feedbacks/feedback-04.webp" data-feedback-index="3"
           data-feedback-caption="Redução de medidas e afinamento de cintura perceptível">
           <div>
             <div class="flex items-center justify-between mb-3 px-1 pt-1">
@@ -1772,8 +1823,8 @@
             </div>
             <div
               class="relative w-full rounded-xl overflow-hidden bg-neutral-950 border border-white/5 flex items-center justify-center min-h-[220px]">
-              <img src="Assets/feedback/WhatsApp Image 2026-10-29 at 12.18.53 (2).jpeg"
-                alt="Feedback Aluno Team Ribeiro 4" loading="lazy"
+              <img src="assets/images/feedbacks/feedback-04.webp"
+                alt="Feedback Aluno Team Ribeiro 4" width="974" height="950" loading="lazy" decoding="async"
                 class="w-full h-auto max-h-[360px] object-contain group-hover:scale-[1.03] transition-transform duration-300">
               <div
                 class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-center gap-2 text-xs font-bold text-white backdrop-blur-[2px]">
@@ -1796,9 +1847,9 @@
         </div>
 
         <!-- Card 5 -->
-        <div
+        <div role="button" tabindex="0" aria-label="Ampliar feedback 5 de aluno"
           class="feedback-card bg-[#121214]/80 border border-white/10 rounded-2xl overflow-hidden hover:border-red-600/50 transition-all duration-300 p-3 shadow-lg flex flex-col justify-between group cursor-pointer hover:shadow-[0_10px_30px_rgba(229,9,20,0.2)]"
-          data-feedback-src="Assets/feedback/WhatsApp Image 2026-10-29 at 12.18.53 (3).jpeg" data-feedback-index="4"
+          data-feedback-src="assets/images/feedbacks/feedback-05.webp" data-feedback-index="4"
           data-feedback-caption="Acompanhamento próximo com ajustes rápidos de execução">
           <div>
             <div class="flex items-center justify-between mb-3 px-1 pt-1">
@@ -1821,8 +1872,8 @@
             </div>
             <div
               class="relative w-full rounded-xl overflow-hidden bg-neutral-950 border border-white/5 flex items-center justify-center min-h-[220px]">
-              <img src="Assets/feedback/WhatsApp Image 2026-10-29 at 12.18.53 (3).jpeg"
-                alt="Feedback Aluno Team Ribeiro 5" loading="lazy"
+              <img src="assets/images/feedbacks/feedback-05.webp"
+                alt="Feedback Aluno Team Ribeiro 5" width="1000" height="288" loading="lazy" decoding="async"
                 class="w-full h-auto max-h-[360px] object-contain group-hover:scale-[1.03] transition-transform duration-300">
               <div
                 class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-center gap-2 text-xs font-bold text-white backdrop-blur-[2px]">
@@ -1845,9 +1896,9 @@
         </div>
 
         <!-- Card 6 -->
-        <div
+        <div role="button" tabindex="0" aria-label="Ampliar feedback 6 de aluno"
           class="feedback-card bg-[#121214]/80 border border-white/10 rounded-2xl overflow-hidden hover:border-red-600/50 transition-all duration-300 p-3 shadow-lg flex flex-col justify-between group cursor-pointer hover:shadow-[0_10px_30px_rgba(229,9,20,0.2)]"
-          data-feedback-src="Assets/feedback/WhatsApp Image 2026-10-29 at 12.18.53.jpeg" data-feedback-index="5"
+          data-feedback-src="assets/images/feedbacks/feedback-06.webp" data-feedback-index="5"
           data-feedback-caption="Físico transformado sem dor e com técnica biomecânica apurada">
           <div>
             <div class="flex items-center justify-between mb-3 px-1 pt-1">
@@ -1870,8 +1921,8 @@
             </div>
             <div
               class="relative w-full rounded-xl overflow-hidden bg-neutral-950 border border-white/5 flex items-center justify-center min-h-[220px]">
-              <img src="Assets/feedback/WhatsApp Image 2026-10-29 at 12.18.53.jpeg" alt="Feedback Aluno Team Ribeiro 6"
-                loading="lazy"
+              <img src="assets/images/feedbacks/feedback-06.webp" alt="Feedback Aluno Team Ribeiro 6"
+                width="1000" height="978" loading="lazy" decoding="async"
                 class="w-full h-auto max-h-[360px] object-contain group-hover:scale-[1.03] transition-transform duration-300">
               <div
                 class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-center gap-2 text-xs font-bold text-white backdrop-blur-[2px]">
@@ -1894,9 +1945,9 @@
         </div>
 
         <!-- Card 7 -->
-        <div
+        <div role="button" tabindex="0" aria-label="Ampliar feedback 7 de aluno"
           class="feedback-card bg-[#121214]/80 border border-white/10 rounded-2xl overflow-hidden hover:border-red-600/50 transition-all duration-300 p-3 shadow-lg flex flex-col justify-between group cursor-pointer hover:shadow-[0_10px_30px_rgba(229,9,20,0.2)]"
-          data-feedback-src="Assets/feedback/WhatsApp Image 2026-10-29 at 12.18.54 (1).jpeg" data-feedback-index="6"
+          data-feedback-src="assets/images/feedbacks/feedback-07.webp" data-feedback-index="6"
           data-feedback-caption="Segurança e evolução consistente com feedback contínuo">
           <div>
             <div class="flex items-center justify-between mb-3 px-1 pt-1">
@@ -1919,8 +1970,8 @@
             </div>
             <div
               class="relative w-full rounded-xl overflow-hidden bg-neutral-950 border border-white/5 flex items-center justify-center min-h-[220px]">
-              <img src="Assets/feedback/WhatsApp Image 2026-10-29 at 12.18.54 (1).jpeg"
-                alt="Feedback Aluno Team Ribeiro 7" loading="lazy"
+              <img src="assets/images/feedbacks/feedback-07.webp"
+                alt="Feedback Aluno Team Ribeiro 7" width="1000" height="560" loading="lazy" decoding="async"
                 class="w-full h-auto max-h-[360px] object-contain group-hover:scale-[1.03] transition-transform duration-300">
               <div
                 class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-center gap-2 text-xs font-bold text-white backdrop-blur-[2px]">
@@ -1943,9 +1994,9 @@
         </div>
 
         <!-- Card 8 -->
-        <div
+        <div role="button" tabindex="0" aria-label="Ampliar feedback 8 de aluno"
           class="feedback-card bg-[#121214]/80 border border-white/10 rounded-2xl overflow-hidden hover:border-red-600/50 transition-all duration-300 p-3 shadow-lg flex flex-col justify-between group cursor-pointer hover:shadow-[0_10px_30px_rgba(229,9,20,0.2)]"
-          data-feedback-src="Assets/feedback/WhatsApp Image 2026-10-29 at 12.18.54.jpeg" data-feedback-index="7"
+          data-feedback-src="assets/images/feedbacks/feedback-08.webp" data-feedback-index="7"
           data-feedback-caption="Resultados visíveis no espelho e aumento expressivo de força">
           <div>
             <div class="flex items-center justify-between mb-3 px-1 pt-1">
@@ -1968,8 +2019,8 @@
             </div>
             <div
               class="relative w-full rounded-xl overflow-hidden bg-neutral-950 border border-white/5 flex items-center justify-center min-h-[220px]">
-              <img src="Assets/feedback/WhatsApp Image 2026-10-29 at 12.18.54.jpeg" alt="Feedback Aluno Team Ribeiro 8"
-                loading="lazy"
+              <img src="assets/images/feedbacks/feedback-08.webp" alt="Feedback Aluno Team Ribeiro 8"
+                width="909" height="834" loading="lazy" decoding="async"
                 class="w-full h-auto max-h-[360px] object-contain group-hover:scale-[1.03] transition-transform duration-300">
               <div
                 class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-center gap-2 text-xs font-bold text-white backdrop-blur-[2px]">
@@ -2002,8 +2053,8 @@
             <i data-lucide="message-square-quote" class="w-6 h-6"></i>
           </div>
           <div>
-            <h4 class="text-base sm:text-lg font-bold text-white font-display uppercase tracking-wide">Resultados
-              Comprovados no Dia a Dia</h4>
+            <h3 class="text-base sm:text-lg font-bold text-white font-display uppercase tracking-wide">Resultados
+              Comprovados no Dia a Dia</h3>
             <p class="text-xs sm:text-sm text-gray-400">Conversas reais retiradas diretamente dos nossos canais oficiais
               de acompanhamento com o Treinador Samuel Ribeiro.</p>
           </div>
@@ -2040,7 +2091,7 @@
       <!-- Main Image Container com Setas -->
       <div
         class="relative w-full flex items-center justify-center overflow-hidden rounded-2xl bg-[#0e0e11] border border-white/20 shadow-2xl p-2 sm:p-4">
-        <img id="feedback-modal-img" src="" alt="Feedback ampliado de aluno Team Ribeiro"
+        <img id="feedback-modal-img" alt="Feedback ampliado de aluno Team Ribeiro"
           class="max-h-[76vh] w-auto max-w-full object-contain rounded-xl select-none transition-transform duration-200">
 
         <!-- Botão Navegação Anterior -->
@@ -2218,7 +2269,8 @@
         <div class="md:col-span-6 flex flex-col items-start">
           <a href="#inicio" class="flex items-center gap-3 mb-4 group focus:outline-none"
             aria-label="Team Ribeiro Início">
-            <img src="Assets/logo.png" alt="Team Ribeiro Logo"
+            <img src="assets/logo/logo-team-ribeiro.webp" alt="Team Ribeiro Logo" width="655" height="422"
+              loading="lazy" decoding="async"
               class="h-9 sm:h-11 w-auto object-contain filter drop-shadow-[0_0_12px_rgba(255,255,255,0.25)] group-hover:scale-105 transition-transform duration-300">
             <span class="font-display font-black text-xl tracking-wider text-white">
               TEAM <span class="text-red-600">RIBEIRO</span>
@@ -2315,6 +2367,34 @@
     </div>
   </footer>
 
+  <div class="vl-tech-credit-bar">
+    <a
+      href="https://www.instagram.com/vl__tech/"
+      class="vl-tech-credit-link"
+      aria-label="Created by VL Tech"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <span class="vl-tech-credit-label">Created by</span>
+      <svg
+        class="vl-tech-credit-sig"
+        viewBox="0 0 260 64"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+        aria-hidden="true"
+      >
+        <g class="vl-tech-credit-sig__vl" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M16 14 C22 28 28 45 34 48 C41 44 55 20 68 8 C63 24 54 44 52 48 C60 47 72 43 82 39" />
+        </g>
+        <g class="vl-tech-credit-sig__tech" stroke="currentColor" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M94 18 C112 14 134 11 152 11 M119 14 C115 28 111 41 109 48" />
+          <path d="M123 37 C132 37 141 32 140 28 C138 24 128 29 126 37 C125 44 133 46 143 42 C149 40 156 32 162 29 C155 29 148 35 149 41 C150 46 160 45 170 36 C176 28 183 14 186 9 C181 24 174 39 172 46 C177 37 186 31 192 33 C196 35 192 43 199 44 C206 45 216 39 227 33" />
+        </g>
+        <path class="vl-tech-credit-sig__swash" d="M26 55 C84 49 162 48 232 54" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" />
+      </svg>
+    </a>
+  </div>
+
 
   <!-- Mobile Sticky Bottom Call-to-Action Bar -->
   <div
@@ -2339,19 +2419,32 @@
 
 
   <!-- ========================================================================
-       EXTERNAL SCRIPTS & LIBRARIES
+       EXTERNAL SCRIPTS & LIBRARIES (PINNED VERSIONS + SHA-384 SRI)
        ======================================================================== -->
+  <!-- Lucide Icons -->
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.469.0/dist/umd/lucide.min.js"
+    integrity="sha384-hJnF5AwidE18GSWTAGHv3ByzzvfNZ1Tcx5y1UUV3WkauuMCEzBJBMSwSt/PUPXnM"
+    crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
+
   <!-- GSAP & ScrollTrigger -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"
+    integrity="sha384-g4NTh/Iv5PPU4xPyhEWqPcwtNXOvdaDI8LLnyYfyNZOjKJeYQyjzQ9X5275eBjpt"
+    crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"
+    integrity="sha384-Z3REaz79l2IaAZqJsSABtTbhjgOUYyV3p90XNnAPCSHg3EMTz1fouunq9WZRtj3d"
+    crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
 
   <!-- Three.js & OrbitControls -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"
+    integrity="sha384-CI3ELBVUz9XQO+97x6nwMDPosPR5XvsxW2ua7N1Xeygeh1IxtgqtCkGfQY9WWdHu"
+    crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"
+    integrity="sha384-wagZhIFgY4hD+7awjQjR4e2E294y6J2HSnd8eTNc15ZubTeQeVRZwhQJ+W6hnBsf"
+    crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
 
   <!-- Application Modules -->
-  <script src="js/biomechanics3d.js"></script>
-  <script src="js/main.js"></script>
+  <script src="js/biomechanics3d.js?v=20261218" defer></script>
+  <script src="js/main.js?v=20261218" defer></script>
 
 </body>
 

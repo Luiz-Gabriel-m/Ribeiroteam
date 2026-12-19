@@ -3,8 +3,6 @@
    Treinador Samuel Ribeiro (@treinador_samuelribeiro)
    ========================================================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,700&family=Syne:wght@700;800;900&display=swap');
-
 :root {
   --bg-primary: #070707;
   --bg-secondary: #0c0c0e;
@@ -59,13 +57,14 @@
 /* Base resets & typography */
 html {
   scroll-behavior: smooth;
+  overflow-x: clip;
   background-color: var(--bg-primary);
   color: var(--text-primary);
   font-family: var(--font-body);
 }
 
 body {
-  overflow-x: hidden;
+  overflow-x: clip;
   background-color: var(--bg-primary);
   color: var(--text-primary);
   -webkit-font-smoothing: antialiased;
@@ -198,25 +197,45 @@ body {
   border-radius: 9999px;
 }
 
-/* Hero Portrait Red Rim Lighting */
-.hero-portrait-container {
-  position: relative;
-  display: inline-block;
-  width: 100%;
-}
-
-.hero-portrait-container::after {
-  content: '';
+/* Pure Radial-Gradient Ambient Glows (Zero GPU filter:blur) */
+.ambient-glow {
   position: absolute;
-  inset: -16px;
-  background: radial-gradient(circle at 60% 45%, rgba(229, 9, 20, 0.45) 0%, rgba(229, 9, 20, 0.12) 45%, transparent 70%);
-  z-index: -1;
-  filter: blur(32px);
+  border-radius: 9999px;
   pointer-events: none;
+  background: radial-gradient(circle, rgba(229, 9, 20, 0.16) 0%, rgba(229, 9, 20, 0.05) 42%, transparent 72%);
 }
 
-.hero-portrait-img {
-  filter: contrast(1.06) brightness(1.03);
+.ambient-glow--preloader {
+  width: 420px;
+  height: 420px;
+}
+
+.ambient-glow--hero {
+  top: 12%;
+  right: -80px;
+  width: 640px;
+  height: 640px;
+}
+
+.ambient-glow--app {
+  top: 50%;
+  left: 25%;
+  transform: translate(-50%, -50%);
+  width: 680px;
+  height: 680px;
+}
+
+.ambient-glow--deadlift {
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 760px;
+  height: 760px;
+}
+
+.comparison-slider-bar:focus-visible .comparison-slider-btn {
+  outline: 2px solid #E50914;
+  outline-offset: 3px;
 }
 
 /* Smartphone Mockup & Training Sheet Component */
@@ -389,20 +408,31 @@ body {
 }
 
 
-/* Marquee Banner */
-@keyframes marquee {
-  0% { transform: translateX(0%); }
-  100% { transform: translateX(-50%); }
+/* 3D Toolbar Active States */
+[data-phase-btn].active-phase {
+  color: #FFFFFF;
+  background-color: #DC2626;
+  box-shadow: 0 0 15px rgba(229, 9, 20, 0.5);
 }
 
-.animate-marquee {
-  display: flex;
-  width: 200%;
-  animation: marquee 24s linear infinite;
+[data-cam-preset].active-cam {
+  color: #FFFFFF;
+  background-color: rgba(229, 9, 20, 0.25);
+  border: 1px solid rgba(229, 9, 20, 0.45);
 }
 
-.animate-marquee:hover {
-  animation-play-state: paused;
+/* Reduced Motion Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
 
 /* 3D Canvas Container */

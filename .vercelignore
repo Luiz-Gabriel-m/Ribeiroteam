@@ -1,0 +1,12 @@
+.agents/
+.claude/
+.git/
+scripts/
+padrao-criacao/
+processo-criacao-local/
+padrao-de-criacao-vl-tech-v3*.zip
+AGENTS.md
+README.md
+package.json
+package-lock.json
+tailwind.config.js

@@ -83,6 +83,41 @@ body {
   font-family: var(--font-body);
 }
 
+/* Fluid Display Headings (Calibrated for wide Syne font from 320px to 1920px) */
+.hero-heading-fluid {
+  font-size: clamp(1.65rem, 4.3vw, 3rem);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+}
+
+.section-heading-fluid {
+  font-size: clamp(1.25rem, 4.8vw, 2.95rem);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  max-width: 100%;
+  overflow-wrap: break-word;
+}
+
+/* Pre-Anamnese Option Pills */
+.anamnese-pill {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.04);
+  color: #D4D4D8;
+  transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.anamnese-pill:hover {
+  border-color: rgba(229, 9, 20, 0.45);
+  color: #FFFFFF;
+}
+
+.anamnese-pill.is-selected {
+  border-color: rgba(229, 9, 20, 0.85);
+  background: rgba(229, 9, 20, 0.18);
+  color: #FFFFFF;
+  box-shadow: 0 0 16px rgba(229, 9, 20, 0.25);
+}
+
 /* Ambient glow & technical lighting */
 .red-glow-sm {
   box-shadow: 0 0 15px rgba(229, 9, 20, 0.35);

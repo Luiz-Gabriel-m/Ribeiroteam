@@ -80,6 +80,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   setupPlanCards3D();
   setupComparisonSlider();
+  setupAnamneseModal();
   setupFeedbacksGallery();
   setupFAQAccordion();
 
@@ -994,3 +995,166 @@ function setupFeedbacksGallery() {
 }
 
 window.setupFeedbacksGallery = setupFeedbacksGallery;
+
+/**
+ * Pré-Anamnese Interativa (Questionário nos Cards de Objetivos -> WhatsApp)
+ * Zero innerHTML, validação inline, cooldown anti-spam e acessibilidade por teclado
+ */
+function setupAnamneseModal() {
+  const triggers = document.querySelectorAll("[data-anamnese-objetivo]");
+  const modal = document.getElementById("anamnese-modal");
+  const closeBtn = document.getElementById("anamnese-modal-close");
+  const form = document.getElementById("anamnese-form");
+  const nomeInput = document.getElementById("anamnese-nome");
+  const idadeInput = document.getElementById("anamnese-idade");
+  const medidasInput = document.getElementById("anamnese-medidas");
+  const lesoesInput = document.getElementById("anamnese-lesoes");
+  const metaInput = document.getElementById("anamnese-meta");
+  const errorBox = document.getElementById("anamnese-error");
+
+  if (!modal || !form || triggers.length === 0) return;
+
+  const WHATSAPP_PHONE = "553598657628";
+  const selected = {
+    objetivo: "Musculação & Estética",
+    nivel: "Intermediário",
+    frequencia: "4x por semana",
+    local: "Academia completa"
+  };
+
+  let isOpen = false;
+  let lastSubmitTs = 0;
+
+  function selectPill(groupName, value) {
+    selected[groupName] = value;
+    const group = modal.querySelector(`[data-pill-group="${groupName}"]`);
+    if (!group) return;
+    group.querySelectorAll("[data-pill-value]").forEach((btn) => {
+      const active = btn.getAttribute("data-pill-value") === value;
+      btn.classList.toggle("is-selected", active);
+      btn.setAttribute("aria-pressed", String(active));
+    });
+  }
+
+  // Initialize pill groups
+  modal.querySelectorAll("[data-pill-group]").forEach((group) => {
+    const groupName = group.getAttribute("data-pill-group");
+    if (!groupName) return;
+    group.querySelectorAll("[data-pill-value]").forEach((btn) => {
+      const val = btn.getAttribute("data-pill-value") || "";
+      btn.setAttribute("aria-pressed", String(btn.classList.contains("is-selected")));
+      btn.addEventListener("click", () => selectPill(groupName, val));
+    });
+  });
+
+  function showError(msg) {
+    if (!errorBox) return;
+    errorBox.textContent = msg;
+    errorBox.classList.remove("hidden");
+  }
+
+  function clearError() {
+    if (!errorBox) return;
+    errorBox.textContent = "";
+    errorBox.classList.add("hidden");
+  }
+
+  function openModal(objetivo) {
+    if (objetivo) selectPill("objetivo", objetivo);
+    clearError();
+    modal.classList.remove("hidden");
+    requestAnimationFrame(() => {
+      modal.classList.remove("opacity-0");
+      modal.classList.add("opacity-100");
+    });
+    document.body.style.overflowY = "hidden";
+    isOpen = true;
+    if (nomeInput) {
+      setTimeout(() => nomeInput.focus(), 120);
+    }
+  }
+
+  function closeModal() {
+    if (!isOpen) return;
+    modal.classList.remove("opacity-100");
+    modal.classList.add("opacity-0");
+    setTimeout(() => {
+      modal.classList.add("hidden");
+    }, 250);
+    document.body.style.overflowY = "";
+    isOpen = false;
+  }
+
+  triggers.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const objetivo = btn.getAttribute("data-anamnese-objetivo") || "Musculação & Estética";
+      openModal(objetivo);
+    });
+  });
+
+  if (closeBtn) closeBtn.addEventListener("click", closeModal);
+
+  modal.addEventListener("click", (e) => {
+    if (e.target === modal) closeModal();
+  });
+
+  window.addEventListener("keydown", (e) => {
+    if (isOpen && e.key === "Escape") {
+      closeModal();
+    }
+  });
+
+  if (nomeInput) {
+    nomeInput.addEventListener("input", clearError);
+  }
+
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    clearError();
+
+    const now = Date.now();
+    if (now - lastSubmitTs < 1500) return;
+
+    const nome = (nomeInput?.value || "").trim();
+    const idade = (idadeInput?.value || "").trim();
+    const medidas = (medidasInput?.value || "").trim();
+    const lesoes = (lesoesInput?.value || "").trim();
+    const meta = (metaInput?.value || "").trim();
+
+    if (nome.length < 2) {
+      showError("Por favor, informe seu nome para enviarmos sua pré-anamnese.");
+      if (nomeInput) nomeInput.focus();
+      return;
+    }
+
+    if (idade && (Number(idade) < 14 || Number(idade) > 90)) {
+      showError("Informe uma idade válida entre 14 e 90 anos.");
+      if (idadeInput) idadeInput.focus();
+      return;
+    }
+
+    lastSubmitTs = now;
+
+    const lines = [
+      "Olá, Treinador Samuel Ribeiro! Preenchi minha pré-anamnese no site do Team Ribeiro:",
+      "",
+      `• Objetivo: ${selected.objetivo}`,
+      `• Nome: ${nome}`
+    ];
+
+    if (idade) lines.push(`• Idade: ${idade} anos`);
+    if (medidas) lines.push(`• Peso / Altura: ${medidas}`);
+    lines.push(`• Nível de treino: ${selected.nivel}`);
+    lines.push(`• Frequência semanal: ${selected.frequencia}`);
+    lines.push(`• Local de treino: ${selected.local}`);
+    lines.push(`• Dores / Lesões: ${lesoes || "Nenhuma informada"}`);
+    if (meta) lines.push(`• Principal meta: ${meta}`);
+    lines.push("", "Quero saber como funciona a consultoria personalizada para o meu perfil!");
+
+    const whatsappUrl = `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(lines.join("\n"))}`;
+    window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+    closeModal();
+  });
+}
+
+window.setupAnamneseModal = setupAnamneseModal;

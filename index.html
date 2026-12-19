@@ -104,7 +104,7 @@
   </script>
 
   <!-- Boot Flag (Zero Script Inline) -->
-  <script src="js/boot-flag.js?v=20261218"></script>
+  <script src="js/boot-flag.js?v=20261219"></script>
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -114,9 +114,9 @@
     rel="stylesheet">
 
   <!-- Compiled Static Tailwind & Custom Stylesheets -->
-  <link rel="stylesheet" href="css/tailwind.min.css?v=20261218">
-  <link rel="stylesheet" href="css/style.css?v=20261218">
-  <link rel="stylesheet" href="css/sections/vl-tech-credit-bar.css?v=20261218">
+  <link rel="stylesheet" href="css/tailwind.min.css?v=20261219">
+  <link rel="stylesheet" href="css/style.css?v=20261219">
+  <link rel="stylesheet" href="css/sections/vl-tech-credit-bar.css?v=20261219">
 </head>
 
 <body
@@ -308,89 +308,88 @@
         <source src="assets/videos/hero-loop.mp4" type="video/mp4">
       </video>
 
-      <!-- Calibrated Dark Carbon Gradient Overlays (#070707 & Vignette) -->
-      <div class="absolute inset-0 bg-gradient-to-t from-[#070707] via-[#070707]/80 to-[#070707]/75"></div>
-      <div class="absolute inset-0 bg-gradient-to-r from-[#070707] via-[#070707]/75 to-transparent"></div>
+      <!-- Calibrated Dark Carbon Gradient Overlays (Clean cinematic vignette) -->
+      <div class="absolute inset-0 bg-gradient-to-t from-[#070707] via-[#070707]/60 to-[#070707]/55"></div>
+      <div class="absolute inset-0 bg-gradient-to-r from-[#070707]/95 via-[#070707]/65 to-transparent"></div>
       <!-- Subtle Red Volumetric Ambient Radial Glow (Zero GPU Blur) -->
       <div class="ambient-glow ambient-glow--hero pointer-events-none" aria-hidden="true"></div>
     </div>
 
     <!-- Main Content Container -->
-    <div class="relative z-10 max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center">
+    <div class="relative z-10 max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
 
-      <!-- Left Column: Copywriting & High Conversion CTAs (Order-1 on mobile, max-w-xl) -->
+      <!-- Left Column: Copywriting & High Conversion CTAs (Clean Editorial Layout) -->
       <div class="lg:col-span-7 flex flex-col items-start text-left max-w-xl order-1 lg:order-1 w-full">
 
-        <!-- Status / Authority Pill Badge -->
-        <div id="hero-badge" class="tech-badge mb-4 sm:mb-5 shadow-[0_0_15px_rgba(229,9,20,0.3)]">
-          <span class="w-2 h-2 rounded-full bg-red-500 animate-pulse"></span>
-          <span>HIPERTROFIA & ALTA PERFORMANCE</span>
+        <!-- Minimal Authority Eyebrow -->
+        <div id="hero-badge" class="inline-flex items-center gap-2 mb-4 sm:mb-5">
+          <span class="w-2 h-2 rounded-full bg-red-600"></span>
+          <span class="text-[11px] sm:text-xs font-bold uppercase tracking-[0.2em] text-red-400">
+            Hipertrofia &amp; Alta Performance
+          </span>
         </div>
 
-        <!-- Main Headline (Escala tipográfica calibrada para mobile sem quebras estranhas) -->
+        <!-- Main Headline (Escala fluida calibrada para Syne - limpa e sem empilhamento excessivo) -->
         <h1 id="hero-title"
-          class="font-display font-black text-3xl sm:text-4xl lg:text-[46px] xl:text-[50px] uppercase leading-[1.15] tracking-tight mb-4 sm:mb-5">
+          class="font-display font-black hero-heading-fluid uppercase mb-4 sm:mb-5">
           <span class="block text-white">FORÇA, TÉCNICA</span>
           <span class="block text-white">
-            E <span
-              class="bg-gradient-to-r from-red-500 via-red-600 to-rose-700 bg-clip-text text-transparent text-glow">RESULTADO
-              REAL</span>
+            E <span class="bg-gradient-to-r from-red-500 via-red-600 to-rose-600 bg-clip-text text-transparent">RESULTADO REAL</span>
           </span>
-          <span class="block text-white/90 text-2xl sm:text-3xl lg:text-[38px] xl:text-[42px] mt-0.5">
-            COM O TEAM RIBEIRO
+          <span class="block text-white/80 text-[0.72em] tracking-wide mt-1">
+            TEAM RIBEIRO
           </span>
         </h1>
 
-        <!-- Subheadline com escala balanceada -->
+        <!-- Subheadline concisa e direta -->
         <p id="hero-subtitle"
-          class="text-neutral-400 text-sm sm:text-base font-normal leading-relaxed mb-6 sm:mb-7 max-w-lg">
-          Transformação corporal de elite com o Treinador <strong>Samuel Ribeiro</strong>. Hipertrofia científica de
-          precisão, densidade muscular e periodização individualizada para quem não aceita estagnação.
+          class="text-neutral-300 text-sm sm:text-base font-normal leading-relaxed mb-7 sm:mb-8 max-w-md">
+          Consultoria individualizada com o Treinador <strong class="text-white">Samuel Ribeiro</strong>. Treino sob medida, progressão real de carga e acompanhamento técnico contínuo.
         </p>
 
-        <!-- Dual Call-to-Action Buttons (Vertical full-width no mobile, 48px min-height) -->
+        <!-- Dual Call-to-Action Buttons (Limpos, single-line no desktop) -->
         <div id="hero-ctas"
-          class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full sm:w-auto mb-7 sm:mb-8">
+          class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full sm:w-auto mb-8 sm:mb-10">
           <a href="https://wa.me/553598657628?text=Ol%C3%A1%20Samuel!%20Quero%20iniciar%20minha%20consultoria%20com%20o%20Team%20Ribeiro."
             target="_blank" rel="noopener noreferrer"
-            class="btn-primary w-full sm:w-auto min-h-[48px] px-7 py-3.5 rounded-xl text-center text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2.5">
-            <span>Iniciar Minha Transformação</span>
-            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            class="btn-primary w-full sm:w-auto min-h-[48px] px-6 py-3.5 rounded-xl text-center text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 whitespace-nowrap">
+            <span>Iniciar Transformação</span>
+            <i data-lucide="arrow-right" class="w-4 h-4 shrink-0"></i>
           </a>
 
-          <a href="#metodologia-app"
-            class="btn-secondary w-full sm:w-auto min-h-[48px] px-6 py-3.5 rounded-xl text-center text-xs font-semibold uppercase tracking-wider flex items-center justify-center gap-2">
-            <i data-lucide="smartphone" class="w-4 h-4 text-red-500"></i>
-            <span>Planilha de Treino Personalizada</span>
+          <a href="#objetivos"
+            class="btn-secondary w-full sm:w-auto min-h-[48px] px-6 py-3.5 rounded-xl text-center text-xs font-semibold uppercase tracking-wider flex items-center justify-center gap-2 whitespace-nowrap">
+            <i data-lucide="clipboard-list" class="w-4 h-4 text-red-500 shrink-0"></i>
+            <span>Escolher Meu Objetivo</span>
           </a>
         </div>
 
-        <!-- Quick Metrics Bar -->
-        <div id="hero-stats" class="grid grid-cols-3 gap-2 sm:gap-6 pt-5 border-t border-white/10 w-full">
+        <!-- Quick Metrics Bar (Clean & balanced) -->
+        <div id="hero-stats" class="grid grid-cols-3 gap-4 sm:gap-8 pt-5 border-t border-white/10 w-full max-w-md">
           <div class="flex flex-col">
-            <span class="font-display font-extrabold text-xl sm:text-3xl text-white" data-counter-target="500"
+            <span class="font-display font-extrabold text-lg sm:text-2xl text-white" data-counter-target="500"
               data-counter-prefix="+">
               +500
             </span>
-            <span class="text-[10px] sm:text-[11px] text-gray-400 uppercase tracking-wider font-medium">Vidas
+            <span class="text-[10px] sm:text-[11px] text-gray-400 uppercase tracking-wider font-medium mt-0.5">Vidas
               Transformadas</span>
           </div>
 
           <div class="flex flex-col">
-            <span class="font-display font-extrabold text-xl sm:text-3xl text-red-500" data-counter-target="100"
+            <span class="font-display font-extrabold text-lg sm:text-2xl text-red-500" data-counter-target="100"
               data-counter-suffix="%">
               100%
             </span>
             <span
-              class="text-[10px] sm:text-[11px] text-gray-400 uppercase tracking-wider font-medium">Personalizado</span>
+              class="text-[10px] sm:text-[11px] text-gray-400 uppercase tracking-wider font-medium mt-0.5">Personalizado</span>
           </div>
 
           <div class="flex flex-col">
-            <span class="font-display font-extrabold text-xl sm:text-3xl text-white" data-counter-target="5"
+            <span class="font-display font-extrabold text-lg sm:text-2xl text-white" data-counter-target="5"
               data-counter-prefix="+">
               +5
             </span>
-            <span class="text-[10px] sm:text-[11px] text-gray-400 uppercase tracking-wider font-medium">Anos de
+            <span class="text-[10px] sm:text-[11px] text-gray-400 uppercase tracking-wider font-medium mt-0.5">Anos de
               Experiência</span>
           </div>
         </div>
@@ -577,7 +576,7 @@
           </span>
 
           <h2
-            class="font-display font-black text-3xl sm:text-4xl lg:text-5xl uppercase tracking-tight text-white mb-6 leading-tight">
+            class="font-display font-black section-heading-fluid uppercase text-white mb-6">
             PERIODIZAÇÃO CIENTÍFICA <br class="hidden sm:inline">
             <span class="bg-gradient-to-r from-red-500 via-red-600 to-rose-600 bg-clip-text text-transparent text-glow">
               NA PALMA DA SUA MÃO
@@ -669,7 +668,7 @@
       <!-- Section Header -->
       <div class="flex flex-col items-center text-center mb-14">
         <span class="tech-badge mb-3">Metodologia Comprovada</span>
-        <h2 class="font-display font-black text-3xl sm:text-5xl uppercase tracking-tight text-white mb-4">
+        <h2 class="font-display font-black section-heading-fluid uppercase text-white mb-4">
           A CIÊNCIA POR TRÁS DO <span class="text-red-600">SEU RESULTADO</span>
         </h2>
         <p class="text-neutral-300 text-sm sm:text-base max-w-2xl leading-relaxed">
@@ -787,7 +786,7 @@
           <i data-lucide="cpu" class="w-3.5 h-3.5"></i>
           Laboratório Biomecânico WebGL
         </span>
-        <h2 class="font-display font-black text-3xl sm:text-5xl uppercase tracking-tight text-white mb-3">
+        <h2 class="font-display font-black section-heading-fluid uppercase text-white mb-3">
           ANÁLISE CINEMÁTICA 3D: <span class="text-red-600">DEADLIFT</span>
         </h2>
         <p class="text-gray-400 text-sm sm:text-base max-w-3xl">
@@ -804,23 +803,23 @@
         <div class="flex flex-wrap items-center justify-between gap-4 mb-4 pb-4 border-b border-white/10">
 
           <!-- Phase Switcher Tabs -->
-          <div class="flex flex-wrap items-center gap-1.5 sm:gap-2 bg-neutral-900/90 p-1 rounded-xl border border-white/10 text-xs">
+          <div class="grid grid-cols-3 sm:flex items-center gap-1 sm:gap-2 bg-neutral-900/90 p-1 rounded-xl border border-white/10 text-[10px] sm:text-xs w-full sm:w-auto">
             <button data-phase-btn="0.0"
-              class="active-phase px-3 sm:px-3.5 py-1.5 rounded-lg font-bold uppercase transition-all duration-200 text-gray-400 hover:text-white cursor-pointer">
-              Fase 1: Setup
+              class="active-phase px-2 sm:px-3.5 py-1.5 rounded-lg font-bold uppercase transition-all duration-200 text-gray-400 hover:text-white cursor-pointer whitespace-nowrap text-center">
+              <span class="hidden sm:inline">Fase 1: </span>Setup
             </button>
             <button data-phase-btn="0.5"
-              class="px-3 sm:px-3.5 py-1.5 rounded-lg font-bold uppercase transition-all duration-200 text-gray-400 hover:text-white cursor-pointer">
-              Fase 2: Tração
+              class="px-2 sm:px-3.5 py-1.5 rounded-lg font-bold uppercase transition-all duration-200 text-gray-400 hover:text-white cursor-pointer whitespace-nowrap text-center">
+              <span class="hidden sm:inline">Fase 2: </span>Tração
             </button>
             <button data-phase-btn="1.0"
-              class="px-3 sm:px-3.5 py-1.5 rounded-lg font-bold uppercase transition-all duration-200 text-gray-400 hover:text-white cursor-pointer">
-              Fase 3: Lockout
+              class="px-2 sm:px-3.5 py-1.5 rounded-lg font-bold uppercase transition-all duration-200 text-gray-400 hover:text-white cursor-pointer whitespace-nowrap text-center">
+              <span class="hidden sm:inline">Fase 3: </span>Lockout
             </button>
           </div>
 
           <!-- Camera Angles & Extras -->
-          <div class="flex items-center gap-2">
+          <div class="flex flex-wrap items-center gap-2 w-full sm:w-auto justify-between sm:justify-end">
             <!-- Camera Preset Buttons -->
             <div
               class="hidden sm:flex items-center gap-1 bg-neutral-900/80 p-1 rounded-xl border border-white/10 text-xs text-gray-400">
@@ -831,24 +830,24 @@
             </div>
 
             <!-- Vector Toggle -->
-            <button id="deadlift-vector-toggle" aria-pressed="true"
-              class="bg-red-600 text-white px-3 py-1.5 rounded-xl text-xs font-semibold flex items-center gap-1.5 border border-red-500/50 shadow-[0_0_12px_rgba(229,9,20,0.3)]">
-              <i data-lucide="crosshair" class="w-3.5 h-3.5"></i>
+            <button id="deadlift-vector-toggle" aria-pressed="true" aria-label="Alternar Vetores de Força"
+              class="bg-red-600 text-white px-2.5 sm:px-3 py-1.5 rounded-xl text-[11px] sm:text-xs font-semibold flex items-center gap-1.5 border border-red-500/50 shadow-[0_0_12px_rgba(229,9,20,0.3)] whitespace-nowrap">
+              <i data-lucide="crosshair" class="w-3.5 h-3.5 shrink-0"></i>
               <span class="hidden sm:inline">Vetores</span>
             </button>
 
             <!-- Auto-Play Demonstration -->
             <button id="deadlift-play-toggle" aria-pressed="false"
-              class="px-3 py-1.5 rounded-xl text-xs font-semibold flex items-center gap-1.5 border border-white/15 bg-neutral-800 text-gray-200 hover:bg-neutral-700 transition-colors">
-              <i data-lucide="play" class="w-3.5 h-3.5 text-red-500"></i>
+              class="px-2.5 sm:px-3 py-1.5 rounded-xl text-[11px] sm:text-xs font-semibold flex items-center gap-1.5 border border-white/15 bg-neutral-800 text-gray-200 hover:bg-neutral-700 transition-colors whitespace-nowrap">
+              <i data-lucide="play" class="w-3.5 h-3.5 text-red-500 shrink-0"></i>
               <span>Execução Contínua</span>
             </button>
 
             <!-- HUD Toggle Button -->
             <button id="deadlift-hud-toggle"
-              class="px-3 py-1.5 rounded-xl text-xs font-semibold flex items-center gap-1.5 border border-white/15 bg-neutral-800 text-gray-300 hover:bg-neutral-700 transition-colors cursor-pointer"
+              class="px-2.5 sm:px-3 py-1.5 rounded-xl text-[11px] sm:text-xs font-semibold flex items-center gap-1.5 border border-white/15 bg-neutral-800 text-gray-300 hover:bg-neutral-700 transition-colors cursor-pointer whitespace-nowrap"
               title="Alternar HUD Técnico (Atalho: H)" aria-expanded="true">
-              <i data-lucide="eye" class="w-3.5 h-3.5"></i>
+              <i data-lucide="eye" class="w-3.5 h-3.5 shrink-0"></i>
               <span>Ocultar Fases</span>
             </button>
           </div>
@@ -935,8 +934,8 @@
 
       <!-- Section Header -->
       <div class="section-reveal flex flex-col items-center text-center mb-12 sm:mb-16">
-        <span class="tech-badge mb-3">Vagas Mensais Limitadas • Consultoria Oficial</span>
-        <h2 class="font-display font-black text-3xl sm:text-5xl uppercase tracking-tight text-white mb-4">
+        <span class="tech-badge mb-3 text-center">Vagas Mensais Limitadas • Consultoria Oficial</span>
+        <h2 class="font-display font-black section-heading-fluid uppercase text-white mb-4">
           ESCOLHA SEU PROTOCOLO <span class="text-red-600">DE HIPERTROFIA</span>
         </h2>
         <p class="text-gray-400 text-sm sm:text-base max-w-2xl leading-relaxed">
@@ -1265,13 +1264,13 @@
     <div class="max-w-7xl mx-auto">
 
       <!-- Section Header -->
-      <div class="section-reveal flex flex-col items-center text-center mb-12">
-        <span class="tech-badge mb-3">Resultados & Prova Social</span>
-        <h2 class="font-display font-black text-3xl sm:text-5xl uppercase tracking-tight text-white mb-4">
-          TRANSFORMAÇÕES REAIS: <span class="text-red-600">EVOLUÇÃO COMPROVADA</span>
+      <div class="section-reveal flex flex-col items-center text-center mb-10 sm:mb-12 px-1">
+        <span class="tech-badge mb-3">Resultados &amp; Prova Social</span>
+        <h2 class="font-display font-black section-heading-fluid uppercase text-white mb-4">
+          TRANSFORMAÇÕES REAIS: <span class="text-red-600 block sm:inline">EVOLUÇÃO COMPROVADA</span>
         </h2>
         <p class="text-gray-400 text-sm sm:text-base max-w-2xl leading-relaxed">
-          Arraste o controle deslizante para inspecionar a recomposição corporal e hipertrofia estética conquistadas com
+          Arraste o controle deslizante para inspecionar a recomposição corporal e hipertrofia conquistadas com
           o método Team Ribeiro. Alterne entre os casos abaixo.
         </p>
       </div>
@@ -1279,7 +1278,7 @@
       <!-- ========================================================================
            CARROSSEL MULTI-CASOS DE "ANTES E DEPOIS" (SLIDER INTERATIVO 3D)
            ======================================================================== -->
-      <div class="max-w-3xl mx-auto px-4 sm:px-6 mb-20">
+      <div class="max-w-3xl mx-auto px-1 sm:px-6 mb-20">
 
         <!-- Case Switcher Navigation Tabs -->
         <div
@@ -1321,7 +1320,7 @@
 
           <!-- Botão Seta Esquerda -->
           <button id="case-prev-btn" aria-label="Caso Anterior"
-            class="absolute -left-2 sm:-left-6 lg:-left-12 z-30 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-neutral-950/85 backdrop-blur-md border border-white/15 text-white hover:text-white hover:border-white/40 hover:scale-110 active:scale-95 transition-all shadow-[0_4px_20px_rgba(0,0,0,0.8)] flex items-center justify-center cursor-pointer">
+            class="absolute left-1 sm:-left-6 lg:-left-12 z-30 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-neutral-950/85 backdrop-blur-md border border-white/15 text-white hover:text-white hover:border-white/40 hover:scale-110 active:scale-95 transition-all shadow-[0_4px_20px_rgba(0,0,0,0.8)] flex items-center justify-center cursor-pointer">
             <i data-lucide="chevron-left" class="w-5 h-5 sm:w-6 sm:h-6"></i>
           </button>
 
@@ -1380,7 +1379,7 @@
 
           <!-- Botão Seta Direita -->
           <button id="case-next-btn" aria-label="Próximo Caso"
-            class="absolute -right-2 sm:-right-6 lg:-right-12 z-30 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-neutral-950/85 backdrop-blur-md border border-white/15 text-white hover:text-white hover:border-white/40 hover:scale-110 active:scale-95 transition-all shadow-[0_4px_20px_rgba(0,0,0,0.8)] flex items-center justify-center cursor-pointer">
+            class="absolute right-1 sm:-right-6 lg:-right-12 z-30 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-neutral-950/85 backdrop-blur-md border border-white/15 text-white hover:text-white hover:border-white/40 hover:scale-110 active:scale-95 transition-all shadow-[0_4px_20px_rgba(0,0,0,0.8)] flex items-center justify-center cursor-pointer">
             <i data-lucide="chevron-right" class="w-5 h-5 sm:w-6 sm:h-6"></i>
           </button>
 
@@ -1405,198 +1404,162 @@
       </div>
 
       <!-- ========================================================================
-           SEÇÃO: ESCOLHA O SEU OBJETIVO (DARK GYM CARDS CLICÁVEIS WHATSAPP)
+           SEÇÃO: ESCOLHA O SEU OBJETIVO (CARDS COM PRÉ-ANAMNESE ANTES DO WHATSAPP)
            ======================================================================== -->
       <div id="objetivos" class="pt-16 pb-4 border-t border-white/10">
         <!-- Cabeçalho da Seção -->
         <div class="section-reveal flex flex-col items-center text-center mb-10 sm:mb-14">
           <span class="tech-badge mb-3 shadow-[0_0_15px_rgba(229,9,20,0.3)]">
             <span class="w-2 h-2 rounded-full bg-red-500 animate-pulse"></span>
-            <span>Consultoria Personalizada</span>
+            <span>Pré-Anamnese Rápida</span>
           </span>
-          <h2 class="font-display font-black text-3xl sm:text-5xl uppercase tracking-tight text-white mb-3">
+          <h2 class="font-display font-black section-heading-fluid uppercase text-white mb-3">
             ESCOLHA O SEU <span class="text-red-600">OBJETIVO</span>
           </h2>
           <p class="text-gray-400 text-sm sm:text-base max-w-2xl leading-relaxed">
-            Selecione o seu foco de evolução para falar diretamente com o Treinador Samuel Ribeiro e receber um
-            direcionamento 100% individualizado no WhatsApp.
+            Selecione o seu foco de treino para responder uma pré-anamnese rápida de 30 segundos e já chegar no
+            WhatsApp do Treinador Samuel Ribeiro com o seu perfil completo.
           </p>
         </div>
 
         <!-- Grelha Responsiva: 1 coluna em mobile, 2 em tablet e 4 em desktop -->
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-7xl mx-auto px-4 sm:px-6 mb-12">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-7xl mx-auto px-1 sm:px-6 mb-12">
 
           <!-- Card 1 (Musculação / Estética) -->
-          <a href="https://wa.me/553598657628?text=Ol%C3%A1!%20Quero%20focar%20na%20parte%20est%C3%A9tica%20e%20hipertrofia%20com%20muscula%C3%A7%C3%A3o%20pura.%20Como%20funciona%20a%20consultoria%20personalizada%20para%20o%20meu%20caso%3F"
-            target="_blank" rel="noopener noreferrer"
-            class="group relative aspect-[3/4] min-h-[380px] sm:min-h-[440px] rounded-3xl overflow-hidden border border-white/10 hover:border-red-600/70 transition-all duration-300 shadow-xl shadow-black/80 hover:shadow-[0_0_25px_rgba(229,9,20,0.35)] flex flex-col justify-end p-6 sm:p-7 block bg-neutral-950 focus:outline-none focus:ring-2 focus:ring-red-500">
+          <button type="button" data-anamnese-objetivo="Musculação & Estética"
+            class="objetivo-trigger text-left group relative aspect-[3/4] min-h-[380px] sm:min-h-[440px] rounded-3xl overflow-hidden border border-white/10 hover:border-red-600/70 transition-all duration-300 shadow-xl shadow-black/80 hover:shadow-[0_0_25px_rgba(229,9,20,0.35)] flex flex-col justify-end p-6 sm:p-7 w-full bg-neutral-950 focus:outline-none focus:ring-2 focus:ring-red-500 cursor-pointer">
             <!-- Imagem de Fundo com Zoom Suave no Hover -->
             <img src="assets/images/objetivos/musculacao-estetica.webp" alt="Musculação & Estética - Hipertrofia e Definição"
               width="800" height="1072" loading="lazy" decoding="async"
               class="absolute inset-0 w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-500 will-change-transform">
 
-            <!-- Gradiente Escuro Vertical (Garante Contraste Total nos Textos) -->
-            <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent pointer-events-none">
-            </div>
+            <!-- Gradiente Escuro Vertical -->
+            <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent pointer-events-none"></div>
+            <div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors duration-300 pointer-events-none"></div>
 
-            <!-- Vinheta Suave Adicional Dark Gym -->
-            <div
-              class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors duration-300 pointer-events-none">
-            </div>
-
-            <!-- Indicador Flutuante WhatsApp no Topo -->
+            <!-- Indicador Flutuante Pré-Anamnese no Topo -->
             <div
               class="absolute top-4 right-4 z-10 w-9 h-9 rounded-full bg-black/60 backdrop-blur-md border border-white/10 flex items-center justify-center text-white/70 group-hover:text-white group-hover:bg-red-600 group-hover:border-red-500 transition-all duration-300 shadow-lg group-hover:scale-110">
-              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              <i data-lucide="clipboard-list" class="w-4 h-4"></i>
             </div>
 
             <!-- Conteúdo Tipográfico Inferior -->
-            <div class="relative z-10 flex flex-col justify-end">
+            <div class="relative z-10 flex flex-col justify-end w-full">
               <span
                 class="text-red-500 font-bold text-xs uppercase tracking-widest block mb-1.5 drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)]">
                 HIPERTROFIA &amp; DEFINIÇÃO
               </span>
               <h3
-                class="text-white font-extrabold text-xl sm:text-2xl uppercase tracking-tight font-display leading-tight mb-3 drop-shadow-[0_2px_8px_rgba(0,0,0,0.9)]">
+                class="text-white font-extrabold text-lg sm:text-xl uppercase tracking-tight font-display leading-tight mb-3 drop-shadow-[0_2px_8px_rgba(0,0,0,0.9)]">
                 MUSCULAÇÃO &amp; ESTÉTICA
               </h3>
               <div
                 class="flex items-center gap-1.5 text-xs font-semibold text-gray-300 group-hover:text-red-400 transition-colors duration-200 pt-2 border-t border-white/10">
-                <span>Falar no WhatsApp</span>
+                <span>Fazer Pré-Anamnese</span>
                 <i data-lucide="arrow-up-right"
                   class="w-3.5 h-3.5 transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform duration-200 text-red-500"></i>
               </div>
             </div>
-          </a>
+          </button>
 
           <!-- Card 2 (Treino Híbrido) -->
-          <a href="https://wa.me/553598657628?text=Ol%C3%A1!%20Tenho%20interesse%20no%20treino%20h%C3%ADbrido%20combinando%20corrida%20e%20muscula%C3%A7%C3%A3o.%20Quero%20saber%20como%20conciliar%20os%20dois%20sem%20perder%20massa%20muscular!"
-            target="_blank" rel="noopener noreferrer"
-            class="group relative aspect-[3/4] min-h-[380px] sm:min-h-[440px] rounded-3xl overflow-hidden border border-white/10 hover:border-red-600/70 transition-all duration-300 shadow-xl shadow-black/80 hover:shadow-[0_0_25px_rgba(229,9,20,0.35)] flex flex-col justify-end p-6 sm:p-7 block bg-neutral-950 focus:outline-none focus:ring-2 focus:ring-red-500">
-            <!-- Imagem de Fundo com Zoom Suave no Hover -->
+          <button type="button" data-anamnese-objetivo="Treino Híbrido"
+            class="objetivo-trigger text-left group relative aspect-[3/4] min-h-[380px] sm:min-h-[440px] rounded-3xl overflow-hidden border border-white/10 hover:border-red-600/70 transition-all duration-300 shadow-xl shadow-black/80 hover:shadow-[0_0_25px_rgba(229,9,20,0.35)] flex flex-col justify-end p-6 sm:p-7 w-full bg-neutral-950 focus:outline-none focus:ring-2 focus:ring-red-500 cursor-pointer">
             <img src="assets/images/objetivos/treino-hibrido.webp" alt="Atleta Híbrido - Corrida e Força"
               width="800" height="1072" loading="lazy" decoding="async"
               class="absolute inset-0 w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-500 will-change-transform">
 
-            <!-- Gradiente Escuro Vertical (Garante Contraste Total nos Textos) -->
-            <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent pointer-events-none">
-            </div>
+            <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent pointer-events-none"></div>
+            <div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors duration-300 pointer-events-none"></div>
 
-            <!-- Vinheta Suave Adicional Dark Gym -->
-            <div
-              class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors duration-300 pointer-events-none">
-            </div>
-
-            <!-- Indicador Flutuante WhatsApp no Topo -->
             <div
               class="absolute top-4 right-4 z-10 w-9 h-9 rounded-full bg-black/60 backdrop-blur-md border border-white/10 flex items-center justify-center text-white/70 group-hover:text-white group-hover:bg-red-600 group-hover:border-red-500 transition-all duration-300 shadow-lg group-hover:scale-110">
-              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              <i data-lucide="clipboard-list" class="w-4 h-4"></i>
             </div>
 
-            <!-- Conteúdo Tipográfico Inferior -->
-            <div class="relative z-10 flex flex-col justify-end">
+            <div class="relative z-10 flex flex-col justify-end w-full">
               <span
                 class="text-red-500 font-bold text-xs uppercase tracking-widest block mb-1.5 drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)]">
                 FORÇA &amp; RESISTÊNCIA
               </span>
               <h3
-                class="text-white font-extrabold text-xl sm:text-2xl uppercase tracking-tight font-display leading-tight mb-3 drop-shadow-[0_2px_8px_rgba(0,0,0,0.9)]">
+                class="text-white font-extrabold text-lg sm:text-xl uppercase tracking-tight font-display leading-tight mb-3 drop-shadow-[0_2px_8px_rgba(0,0,0,0.9)]">
                 TREINO HÍBRIDO
               </h3>
               <div
                 class="flex items-center gap-1.5 text-xs font-semibold text-gray-300 group-hover:text-red-400 transition-colors duration-200 pt-2 border-t border-white/10">
-                <span>Falar no WhatsApp</span>
+                <span>Fazer Pré-Anamnese</span>
                 <i data-lucide="arrow-up-right"
                   class="w-3.5 h-3.5 transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform duration-200 text-red-500"></i>
               </div>
             </div>
-          </a>
+          </button>
 
           <!-- Card 3 (HYROX / Cross) -->
-          <a href="https://wa.me/553598657628?text=Ol%C3%A1!%20Quero%20me%20preparar%20para%20HYROX%20e%20desafios%20de%20alta%20intensidade%20funcional.%20Como%20estruturamos%20essa%20prepara%C3%A7%C3%A3o%20espec%C3%ADfica%3F"
-            target="_blank" rel="noopener noreferrer"
-            class="group relative aspect-[3/4] min-h-[380px] sm:min-h-[440px] rounded-3xl overflow-hidden border border-white/10 hover:border-red-600/70 transition-all duration-300 shadow-xl shadow-black/80 hover:shadow-[0_0_25px_rgba(229,9,20,0.35)] flex flex-col justify-end p-6 sm:p-7 block bg-neutral-950 focus:outline-none focus:ring-2 focus:ring-red-500">
-            <!-- Imagem de Fundo com Zoom Suave no Hover -->
+          <button type="button" data-anamnese-objetivo="HYROX"
+            class="objetivo-trigger text-left group relative aspect-[3/4] min-h-[380px] sm:min-h-[440px] rounded-3xl overflow-hidden border border-white/10 hover:border-red-600/70 transition-all duration-300 shadow-xl shadow-black/80 hover:shadow-[0_0_25px_rgba(229,9,20,0.35)] flex flex-col justify-end p-6 sm:p-7 w-full bg-neutral-950 focus:outline-none focus:ring-2 focus:ring-red-500 cursor-pointer">
             <img src="assets/images/objetivos/hyrox-performance.webp" alt="HYROX & CrossFit - Alta Performance"
               width="800" height="1072" loading="lazy" decoding="async"
               class="absolute inset-0 w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-500 will-change-transform">
 
-            <!-- Gradiente Escuro Vertical (Garante Contraste Total nos Textos) -->
-            <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent pointer-events-none">
-            </div>
+            <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent pointer-events-none"></div>
+            <div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors duration-300 pointer-events-none"></div>
 
-            <!-- Vinheta Suave Adicional Dark Gym -->
-            <div
-              class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors duration-300 pointer-events-none">
-            </div>
-
-            <!-- Indicador Flutuante WhatsApp no Topo -->
             <div
               class="absolute top-4 right-4 z-10 w-9 h-9 rounded-full bg-black/60 backdrop-blur-md border border-white/10 flex items-center justify-center text-white/70 group-hover:text-white group-hover:bg-red-600 group-hover:border-red-500 transition-all duration-300 shadow-lg group-hover:scale-110">
-              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              <i data-lucide="clipboard-list" class="w-4 h-4"></i>
             </div>
 
-            <!-- Conteúdo Tipográfico Inferior -->
-            <div class="relative z-10 flex flex-col justify-end">
+            <div class="relative z-10 flex flex-col justify-end w-full">
               <span
                 class="text-red-500 font-bold text-xs uppercase tracking-widest block mb-1.5 drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)]">
                 ALTA PERFORMANCE
               </span>
               <h3
-                class="text-white font-extrabold text-xl sm:text-2xl uppercase tracking-tight font-display leading-tight mb-3 drop-shadow-[0_2px_8px_rgba(0,0,0,0.9)]">
+                class="text-white font-extrabold text-lg sm:text-xl uppercase tracking-tight font-display leading-tight mb-3 drop-shadow-[0_2px_8px_rgba(0,0,0,0.9)]">
                 HYROX
               </h3>
               <div
                 class="flex items-center gap-1.5 text-xs font-semibold text-gray-300 group-hover:text-red-400 transition-colors duration-200 pt-2 border-t border-white/10">
-                <span>Falar no WhatsApp</span>
+                <span>Fazer Pré-Anamnese</span>
                 <i data-lucide="arrow-up-right"
                   class="w-3.5 h-3.5 transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform duration-200 text-red-500"></i>
               </div>
             </div>
-          </a>
+          </button>
 
           <!-- Card 4 (Reabilitação / Saúde) -->
-          <a href="https://wa.me/553598657628?text=Ol%C3%A1!%20Busco%20um%20acompanhamento%20com%20foco%20em%20reabilita%C3%A7%C3%A3o%2C%20mobilidade%20e%20melhora%20da%20qualidade%20de%20vida.%20Como%20iniciamos%20a%20avalia%C3%A7%C3%A3o%3F"
-            target="_blank" rel="noopener noreferrer"
-            class="group relative aspect-[3/4] min-h-[380px] sm:min-h-[440px] rounded-3xl overflow-hidden border border-white/10 hover:border-red-600/70 transition-all duration-300 shadow-xl shadow-black/80 hover:shadow-[0_0_25px_rgba(229,9,20,0.35)] flex flex-col justify-end p-6 sm:p-7 block bg-neutral-950 focus:outline-none focus:ring-2 focus:ring-red-500">
-            <!-- Imagem de Fundo com Zoom Suave no Hover -->
+          <button type="button" data-anamnese-objetivo="Reabilitação & Bem-Estar"
+            class="objetivo-trigger text-left group relative aspect-[3/4] min-h-[380px] sm:min-h-[440px] rounded-3xl overflow-hidden border border-white/10 hover:border-red-600/70 transition-all duration-300 shadow-xl shadow-black/80 hover:shadow-[0_0_25px_rgba(229,9,20,0.35)] flex flex-col justify-end p-6 sm:p-7 w-full bg-neutral-950 focus:outline-none focus:ring-2 focus:ring-red-500 cursor-pointer">
             <img src="assets/images/objetivos/reabilitacao-bem-estar.webp" alt="Reabilitação & Bem-Estar - Saúde e Longevidade Ativa"
               width="800" height="1072" loading="lazy" decoding="async"
               class="absolute inset-0 w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-500 will-change-transform">
 
-            <!-- Gradiente Escuro Vertical (Garante Contraste Total nos Textos) -->
-            <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent pointer-events-none">
-            </div>
+            <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent pointer-events-none"></div>
+            <div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors duration-300 pointer-events-none"></div>
 
-            <!-- Vinheta Suave Adicional Dark Gym -->
-            <div
-              class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors duration-300 pointer-events-none">
-            </div>
-
-            <!-- Indicador Flutuante WhatsApp no Topo -->
             <div
               class="absolute top-4 right-4 z-10 w-9 h-9 rounded-full bg-black/60 backdrop-blur-md border border-white/10 flex items-center justify-center text-white/70 group-hover:text-white group-hover:bg-red-600 group-hover:border-red-500 transition-all duration-300 shadow-lg group-hover:scale-110">
-              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              <i data-lucide="clipboard-list" class="w-4 h-4"></i>
             </div>
 
-            <!-- Conteúdo Tipográfico Inferior -->
-            <div class="relative z-10 flex flex-col justify-end">
+            <div class="relative z-10 flex flex-col justify-end w-full">
               <span
                 class="text-red-500 font-bold text-xs uppercase tracking-widest block mb-1.5 drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)]">
                 SAÚDE &amp; LONGEVIDADE
               </span>
               <h3
-                class="text-white font-extrabold text-xl sm:text-2xl uppercase tracking-tight font-display leading-tight mb-3 drop-shadow-[0_2px_8px_rgba(0,0,0,0.9)]">
+                class="text-white font-extrabold text-lg sm:text-xl uppercase tracking-tight font-display leading-tight mb-3 drop-shadow-[0_2px_8px_rgba(0,0,0,0.9)]">
                 REABILITAÇÃO &amp; BEM-ESTAR
               </h3>
               <div
                 class="flex items-center gap-1.5 text-xs font-semibold text-gray-300 group-hover:text-red-400 transition-colors duration-200 pt-2 border-t border-white/10">
-                <span>Falar no WhatsApp</span>
+                <span>Fazer Pré-Anamnese</span>
                 <i data-lucide="arrow-up-right"
                   class="w-3.5 h-3.5 transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform duration-200 text-red-500"></i>
               </div>
             </div>
-          </a>
+          </button>
 
         </div>
       </div>
@@ -1639,7 +1602,7 @@
           <i data-lucide="shield-check" class="w-3.5 h-3.5 text-red-500"></i>
           <span>PROVA SOCIAL &amp; CONFIANÇA</span>
         </span>
-        <h2 class="font-display font-black text-3xl sm:text-5xl uppercase tracking-tight text-white mb-4">
+        <h2 class="font-display font-black section-heading-fluid uppercase text-white mb-4">
           O QUE DIZEM NOSSOS <span class="text-red-600">ALUNOS</span>
         </h2>
         <p class="text-neutral-300 text-sm sm:text-base max-w-2xl leading-relaxed">
@@ -2124,6 +2087,194 @@
   </div>
 
 
+  <!-- Modal de Pré-Anamnese (Questionário Rápido Antes do WhatsApp) -->
+  <div id="anamnese-modal"
+    class="fixed inset-0 z-[100] bg-black/90 backdrop-blur-md hidden opacity-0 transition-opacity duration-300 flex items-center justify-center p-3 sm:p-6"
+    role="dialog" aria-modal="true" aria-labelledby="anamnese-modal-title">
+    <div
+      class="relative w-full max-w-lg max-h-[90vh] overflow-y-auto rounded-3xl bg-[#0e0e12] border border-white/15 shadow-[0_25px_70px_rgba(0,0,0,0.95)] p-5 sm:p-7">
+
+      <!-- Cabeçalho do Modal -->
+      <div class="flex items-start justify-between gap-4 pb-4 mb-5 border-b border-white/10">
+        <div>
+          <span
+            class="inline-flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-[0.16em] text-red-400 mb-1.5">
+            <span class="w-1.5 h-1.5 rounded-full bg-red-500"></span>
+            <span>Pré-Anamnese • Team Ribeiro</span>
+          </span>
+          <h3 id="anamnese-modal-title" class="font-display font-black text-lg sm:text-xl uppercase text-white">
+            Monte Seu Perfil de Treino
+          </h3>
+          <p class="text-xs text-gray-400 mt-1">
+            Preencha rapidinho para o Treinador Samuel Ribeiro já receber seu perfil no WhatsApp.
+          </p>
+        </div>
+        <button type="button" id="anamnese-modal-close" aria-label="Fechar pré-anamnese"
+          class="w-9 h-9 rounded-full bg-white/5 hover:bg-white/15 border border-white/15 text-gray-300 hover:text-white flex items-center justify-center transition-colors shrink-0 cursor-pointer">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <!-- Formulário -->
+      <form id="anamnese-form" class="space-y-4" novalidate>
+
+        <!-- 1. Objetivo -->
+        <div>
+          <span class="block text-[11px] font-bold uppercase tracking-wider text-gray-300 mb-2">
+            1. Objetivo Principal
+          </span>
+          <div class="grid grid-cols-2 gap-2" data-pill-group="objetivo">
+            <button type="button" data-pill-value="Musculação & Estética"
+              class="anamnese-pill is-selected px-3 py-2.5 rounded-xl text-xs font-semibold text-center cursor-pointer">
+              Musculação &amp; Estética
+            </button>
+            <button type="button" data-pill-value="Treino Híbrido"
+              class="anamnese-pill px-3 py-2.5 rounded-xl text-xs font-semibold text-center cursor-pointer">
+              Treino Híbrido
+            </button>
+            <button type="button" data-pill-value="HYROX"
+              class="anamnese-pill px-3 py-2.5 rounded-xl text-xs font-semibold text-center cursor-pointer">
+              HYROX
+            </button>
+            <button type="button" data-pill-value="Reabilitação & Bem-Estar"
+              class="anamnese-pill px-3 py-2.5 rounded-xl text-xs font-semibold text-center cursor-pointer">
+              Reabilitação &amp; Saúde
+            </button>
+          </div>
+        </div>
+
+        <!-- 2. Nome e Idade -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div class="sm:col-span-2">
+            <label for="anamnese-nome" class="block text-[11px] font-bold uppercase tracking-wider text-gray-300 mb-1.5">
+              2. Seu Nome <span class="text-red-500">*</span>
+            </label>
+            <input id="anamnese-nome" name="nome" type="text" required maxlength="80" autocomplete="name"
+              placeholder="Ex: João Silva"
+              class="w-full px-3.5 py-2.5 rounded-xl bg-neutral-900/90 border border-white/15 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-red-500 transition-colors">
+          </div>
+          <div>
+            <label for="anamnese-idade" class="block text-[11px] font-bold uppercase tracking-wider text-gray-300 mb-1.5">
+              Idade
+            </label>
+            <input id="anamnese-idade" name="idade" type="number" min="14" max="90" inputmode="numeric"
+              placeholder="Ex: 28"
+              class="w-full px-3.5 py-2.5 rounded-xl bg-neutral-900/90 border border-white/15 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-red-500 transition-colors">
+          </div>
+        </div>
+
+        <!-- 3. Peso / Altura -->
+        <div>
+          <label for="anamnese-medidas" class="block text-[11px] font-bold uppercase tracking-wider text-gray-300 mb-1.5">
+            3. Peso e Altura aproximados
+          </label>
+          <input id="anamnese-medidas" name="medidas" type="text" maxlength="50"
+            placeholder="Ex: 78 kg • 1,78 m"
+            class="w-full px-3.5 py-2.5 rounded-xl bg-neutral-900/90 border border-white/15 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-red-500 transition-colors">
+        </div>
+
+        <!-- 4. Nível atual -->
+        <div>
+          <span class="block text-[11px] font-bold uppercase tracking-wider text-gray-300 mb-2">
+            4. Nível Atual de Treino
+          </span>
+          <div class="grid grid-cols-3 gap-2" data-pill-group="nivel">
+            <button type="button" data-pill-value="Iniciante"
+              class="anamnese-pill px-2.5 py-2 rounded-xl text-xs font-semibold text-center cursor-pointer">
+              Iniciante
+            </button>
+            <button type="button" data-pill-value="Intermediário"
+              class="anamnese-pill is-selected px-2.5 py-2 rounded-xl text-xs font-semibold text-center cursor-pointer">
+              Intermediário
+            </button>
+            <button type="button" data-pill-value="Avançado"
+              class="anamnese-pill px-2.5 py-2 rounded-xl text-xs font-semibold text-center cursor-pointer">
+              Avançado
+            </button>
+          </div>
+        </div>
+
+        <!-- 5. Frequência Semanal -->
+        <div>
+          <span class="block text-[11px] font-bold uppercase tracking-wider text-gray-300 mb-2">
+            5. Dias Disponíveis na Semana
+          </span>
+          <div class="grid grid-cols-4 gap-2" data-pill-group="frequencia">
+            <button type="button" data-pill-value="2 a 3x por semana"
+              class="anamnese-pill px-2 py-2 rounded-xl text-xs font-semibold text-center cursor-pointer">
+              2–3x
+            </button>
+            <button type="button" data-pill-value="4x por semana"
+              class="anamnese-pill is-selected px-2 py-2 rounded-xl text-xs font-semibold text-center cursor-pointer">
+              4x
+            </button>
+            <button type="button" data-pill-value="5x por semana"
+              class="anamnese-pill px-2 py-2 rounded-xl text-xs font-semibold text-center cursor-pointer">
+              5x
+            </button>
+            <button type="button" data-pill-value="6x ou mais por semana"
+              class="anamnese-pill px-2 py-2 rounded-xl text-xs font-semibold text-center cursor-pointer">
+              6x+
+            </button>
+          </div>
+        </div>
+
+        <!-- 6. Local de Treino -->
+        <div>
+          <span class="block text-[11px] font-bold uppercase tracking-wider text-gray-300 mb-2">
+            6. Onde Você Treina?
+          </span>
+          <div class="grid grid-cols-3 gap-2" data-pill-group="local">
+            <button type="button" data-pill-value="Academia completa"
+              class="anamnese-pill is-selected px-2 py-2 rounded-xl text-[11px] sm:text-xs font-semibold text-center cursor-pointer">
+              Academia
+            </button>
+            <button type="button" data-pill-value="Condomínio ou Casa"
+              class="anamnese-pill px-2 py-2 rounded-xl text-[11px] sm:text-xs font-semibold text-center cursor-pointer">
+              Condomínio / Casa
+            </button>
+            <button type="button" data-pill-value="Box / Híbrido"
+              class="anamnese-pill px-2 py-2 rounded-xl text-[11px] sm:text-xs font-semibold text-center cursor-pointer">
+              Box / Híbrido
+            </button>
+          </div>
+        </div>
+
+        <!-- 7. Dores / Lesões -->
+        <div>
+          <label for="anamnese-lesoes" class="block text-[11px] font-bold uppercase tracking-wider text-gray-300 mb-1.5">
+            7. Alguma dor, lesão ou restrição?
+          </label>
+          <input id="anamnese-lesoes" name="lesoes" type="text" maxlength="140"
+            placeholder="Ex: Nenhuma, dor no joelho, hérnia lombar..."
+            class="w-full px-3.5 py-2.5 rounded-xl bg-neutral-900/90 border border-white/15 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-red-500 transition-colors">
+        </div>
+
+        <!-- 8. Meta Principal -->
+        <div>
+          <label for="anamnese-meta" class="block text-[11px] font-bold uppercase tracking-wider text-gray-300 mb-1.5">
+            8. Principal meta ou detalhe importante
+          </label>
+          <textarea id="anamnese-meta" name="meta" rows="2" maxlength="240"
+            placeholder="Ex: Ganhar massa muscular, reduzir gordura, preparar para prova de 10km..."
+            class="w-full px-3.5 py-2.5 rounded-xl bg-neutral-900/90 border border-white/15 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-red-500 transition-colors resize-none"></textarea>
+        </div>
+
+        <!-- Mensagem de Erro Inline -->
+        <p id="anamnese-error" role="alert" class="hidden text-xs font-semibold text-red-400 bg-red-950/50 border border-red-800/50 rounded-xl px-3.5 py-2"></p>
+
+        <!-- Botão Enviar WhatsApp -->
+        <button type="submit" id="anamnese-submit"
+          class="btn-primary w-full py-4 rounded-xl text-xs font-black uppercase tracking-wider flex items-center justify-center gap-2 min-h-[48px] shadow-[0_0_25px_rgba(229,9,20,0.45)] cursor-pointer">
+          <i data-lucide="message-circle" class="w-4 h-4 shrink-0"></i>
+          <span>Enviar Pré-Anamnese no WhatsApp</span>
+        </button>
+
+      </form>
+    </div>
+  </div>
+
+
   <!-- ========================================================================
        7. PERGUNTAS FREQUENTES (FAQ ACCORDION)
        ======================================================================== -->
@@ -2133,7 +2284,7 @@
       <!-- Section Header -->
       <div class="section-reveal flex flex-col items-center text-center mb-16">
         <span class="tech-badge mb-3">Tire Suas Dúvidas</span>
-        <h2 class="font-display font-black text-3xl sm:text-5xl uppercase tracking-tight text-white mb-4">
+        <h2 class="font-display font-black section-heading-fluid uppercase text-white mb-4">
           PERGUNTAS <span class="text-red-600">FREQUENTES</span>
         </h2>
         <p class="text-gray-400 text-base max-w-xl">
@@ -2443,8 +2594,8 @@
     crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
 
   <!-- Application Modules -->
-  <script src="js/biomechanics3d.js?v=20261218" defer></script>
-  <script src="js/main.js?v=20261218" defer></script>
+  <script src="js/biomechanics3d.js?v=20261219" defer></script>
+  <script src="js/main.js?v=20261219" defer></script>
 
 </body>
 

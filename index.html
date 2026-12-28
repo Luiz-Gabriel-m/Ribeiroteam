@@ -104,7 +104,7 @@
   </script>
 
   <!-- Boot Flag (Zero Script Inline) -->
-  <script src="js/boot-flag.js?v=20261219"></script>
+  <script src="js/boot-flag.js?v=20261219b"></script>
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -114,9 +114,9 @@
     rel="stylesheet">
 
   <!-- Compiled Static Tailwind & Custom Stylesheets -->
-  <link rel="stylesheet" href="css/tailwind.min.css?v=20261219">
-  <link rel="stylesheet" href="css/style.css?v=20261219">
-  <link rel="stylesheet" href="css/sections/vl-tech-credit-bar.css?v=20261219">
+  <link rel="stylesheet" href="css/tailwind.min.css?v=20261219b">
+  <link rel="stylesheet" href="css/style.css?v=20261219b">
+  <link rel="stylesheet" href="css/sections/vl-tech-credit-bar.css?v=20261219b">
 </head>
 
 <body
@@ -308,9 +308,9 @@
         <source src="assets/videos/hero-loop.mp4" type="video/mp4">
       </video>
 
-      <!-- Calibrated Dark Carbon Gradient Overlays (Clean cinematic vignette) -->
-      <div class="absolute inset-0 bg-gradient-to-t from-[#070707] via-[#070707]/60 to-[#070707]/55"></div>
-      <div class="absolute inset-0 bg-gradient-to-r from-[#070707]/95 via-[#070707]/65 to-transparent"></div>
+      <!-- Calibrated Dark Carbon Gradient Overlays (Ultra-clean cinematic vignette) -->
+      <div class="absolute inset-0 bg-gradient-to-t from-[#070707] via-[#070707]/45 to-[#070707]/35"></div>
+      <div class="absolute inset-0 bg-gradient-to-r from-[#070707]/85 via-[#070707]/45 to-transparent"></div>
       <!-- Subtle Red Volumetric Ambient Radial Glow (Zero GPU Blur) -->
       <div class="ambient-glow ambient-glow--hero pointer-events-none" aria-hidden="true"></div>
     </div>
@@ -318,20 +318,10 @@
     <!-- Main Content Container -->
     <div class="relative z-10 max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
 
-      <!-- Left Column: Copywriting & High Conversion CTAs (Clean Editorial Layout) -->
+      <!-- Left Column: Ultra-Clean Main Headline Only -->
       <div class="lg:col-span-7 flex flex-col items-start text-left max-w-xl order-1 lg:order-1 w-full">
-
-        <!-- Minimal Authority Eyebrow -->
-        <div id="hero-badge" class="inline-flex items-center gap-2 mb-4 sm:mb-5">
-          <span class="w-2 h-2 rounded-full bg-red-600"></span>
-          <span class="text-[11px] sm:text-xs font-bold uppercase tracking-[0.2em] text-red-400">
-            Hipertrofia &amp; Alta Performance
-          </span>
-        </div>
-
-        <!-- Main Headline (Escala fluida calibrada para Syne - limpa e sem empilhamento excessivo) -->
         <h1 id="hero-title"
-          class="font-display font-black hero-heading-fluid uppercase mb-4 sm:mb-5">
+          class="font-display font-black hero-heading-fluid uppercase">
           <span class="block text-white">FORÇA, TÉCNICA</span>
           <span class="block text-white">
             E <span class="bg-gradient-to-r from-red-500 via-red-600 to-rose-600 bg-clip-text text-transparent">RESULTADO REAL</span>
@@ -340,59 +330,6 @@
             TEAM RIBEIRO
           </span>
         </h1>
-
-        <!-- Subheadline concisa e direta -->
-        <p id="hero-subtitle"
-          class="text-neutral-300 text-sm sm:text-base font-normal leading-relaxed mb-7 sm:mb-8 max-w-md">
-          Consultoria individualizada com o Treinador <strong class="text-white">Samuel Ribeiro</strong>. Treino sob medida, progressão real de carga e acompanhamento técnico contínuo.
-        </p>
-
-        <!-- Dual Call-to-Action Buttons (Limpos, single-line no desktop) -->
-        <div id="hero-ctas"
-          class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full sm:w-auto mb-8 sm:mb-10">
-          <a href="https://wa.me/553598657628?text=Ol%C3%A1%20Samuel!%20Quero%20iniciar%20minha%20consultoria%20com%20o%20Team%20Ribeiro."
-            target="_blank" rel="noopener noreferrer"
-            class="btn-primary w-full sm:w-auto min-h-[48px] px-6 py-3.5 rounded-xl text-center text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 whitespace-nowrap">
-            <span>Iniciar Transformação</span>
-            <i data-lucide="arrow-right" class="w-4 h-4 shrink-0"></i>
-          </a>
-
-          <a href="#objetivos"
-            class="btn-secondary w-full sm:w-auto min-h-[48px] px-6 py-3.5 rounded-xl text-center text-xs font-semibold uppercase tracking-wider flex items-center justify-center gap-2 whitespace-nowrap">
-            <i data-lucide="clipboard-list" class="w-4 h-4 text-red-500 shrink-0"></i>
-            <span>Escolher Meu Objetivo</span>
-          </a>
-        </div>
-
-        <!-- Quick Metrics Bar (Clean & balanced) -->
-        <div id="hero-stats" class="grid grid-cols-3 gap-4 sm:gap-8 pt-5 border-t border-white/10 w-full max-w-md">
-          <div class="flex flex-col">
-            <span class="font-display font-extrabold text-lg sm:text-2xl text-white" data-counter-target="500"
-              data-counter-prefix="+">
-              +500
-            </span>
-            <span class="text-[10px] sm:text-[11px] text-gray-400 uppercase tracking-wider font-medium mt-0.5">Vidas
-              Transformadas</span>
-          </div>
-
-          <div class="flex flex-col">
-            <span class="font-display font-extrabold text-lg sm:text-2xl text-red-500" data-counter-target="100"
-              data-counter-suffix="%">
-              100%
-            </span>
-            <span
-              class="text-[10px] sm:text-[11px] text-gray-400 uppercase tracking-wider font-medium mt-0.5">Personalizado</span>
-          </div>
-
-          <div class="flex flex-col">
-            <span class="font-display font-extrabold text-lg sm:text-2xl text-white" data-counter-target="5"
-              data-counter-prefix="+">
-              +5
-            </span>
-            <span class="text-[10px] sm:text-[11px] text-gray-400 uppercase tracking-wider font-medium mt-0.5">Anos de
-              Experiência</span>
-          </div>
-        </div>
       </div>
 
       <!-- Right Column: Respiro visual para o vídeo hero de fundo -->
@@ -2594,8 +2531,8 @@
     crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
 
   <!-- Application Modules -->
-  <script src="js/biomechanics3d.js?v=20261219" defer></script>
-  <script src="js/main.js?v=20261219" defer></script>
+  <script src="js/biomechanics3d.js?v=20261219b" defer></script>
+  <script src="js/main.js?v=20261219b" defer></script>
 
 </body>
 

@@ -177,12 +177,7 @@ function setupGSAPAnimations(deadlift3D) {
 
   const heroTL = gsap.timeline({ paused: true, defaults: { ease: "power3.out" } });
 
-  heroTL
-    .from("#hero-badge", { opacity: 0, y: -14, duration: 0.45 })
-    .from("#hero-title > span", { opacity: 0, y: 20, stagger: 0.08, duration: 0.55 }, "-=0.25")
-    .from("#hero-subtitle", { opacity: 0, y: 14, duration: 0.45 }, "-=0.35")
-    .from("#hero-ctas", { opacity: 0, y: 14, duration: 0.45 }, "-=0.3")
-    .from("#hero-stats", { opacity: 0, y: 12, duration: 0.45 }, "-=0.25");
+  heroTL.from("#hero-title > span", { opacity: 0, y: 22, stagger: 0.1, duration: 0.65 });
 
   let heroPlayed = false;
   const playHero = () => {
